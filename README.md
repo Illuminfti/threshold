@@ -81,19 +81,23 @@ npm run build
 npm run preview
 ```
 
-### Deploy (Vercel, free)
+### Deploy (free, no credentials in this repo)
 
-This is a static Vite app. From the repo root, with the [Vercel CLI](https://vercel.com/docs/cli) logged in:
+This is a static Vite app (`npm run build` → `dist`). Relative `base` so it works at a domain root or a subpath.
+
+**Vercel**
 
 ```bash
 npx vercel
 ```
 
-Or import `https://github.com/Illuminfti/threshold` in the Vercel dashboard. Framework preset: Vite. Output: `dist`. `vercel.json` already sends `Permissions-Policy: tools=(self)`.
+Or import `https://github.com/Illuminfti/threshold` in the Vercel dashboard. Preset: Vite. Output: `dist`. `vercel.json` sends `Permissions-Policy: tools=(self)`.
 
-If a live URL is published later, it belongs here:
+**GitHub Pages**
 
-**Live URL:** not published from this environment (Vercel auth was unavailable). Use the commands above.
+`.github/workflows/pages.yml` builds and deploys `dist` on push to `main`. In the repo: Settings → Pages → Source: GitHub Actions. The site will be `https://illuminfti.github.io/threshold/`.
+
+**Live URL:** not claimed from this environment (Vercel MCP/CLI auth was unavailable). One-command local run above is the judge fallback.
 
 ## How judges should test
 
