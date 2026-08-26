@@ -1,345 +1,388 @@
-# BRIEF — ELSEWHEN
+# BRIEF — SECOND SURFACE
 
 ## Murder board
 
-The previous brief failed in the room. That is the verdict.
+The category changed. Entertainment is no longer eligible.
 
-1. **Two-Key Machine — dead.** A synchronized gesture is a mechanic, not a product; without a world-changing consequence it is expensive hand-holding.
-2. **Possession — dead.** A permissions panel in a haunted house is still a permissions panel.
-3. **Crew — dead.** Heist verbs make tool calls theatrical, not meaningful.
-4. **Self-trial — dead.** A chatbot arguing in a mirror is still a chatbot.
-5. **Last Witness — dead.** Archive retrieval is worthy but slow, visually incremental, and one rights problem away from an empty table.
-6. **Living table — dead.** Meeting software cannot become profound by calling the minutes a contract.
-7. **Split body — dead.** A metaphor is not a loop, and sharing a character is not automatically fun.
-8. **Portrait that paints you back — dead.** It is generated-art theater with a stop button.
-9. **Radio hut — dead.** Audio atmosphere disguised a small state machine.
-10. **“Something weirder” — dead as guidance.** Novelty without an object and a repeatable desire produces hackathon sludge.
-11. **REMAINS — dead.** It improved the museum framing, not the speed, spectacle, or seven-day feasibility.
-12. **THE OTHER CHAIR — dead.** Evidence rails cannot rescue “AI debates you” from prompt-wrapper gravity.
-13. **NIGHT SIGNAL — dead.** Its signature image was a relay moving after a tool call. The WebMCP role needed explanation, the visual consequence was minor, and the audience correctly saw a themed puzzle rather than an impossible new product.
+1. **NIGHT SIGNAL — dead.** It solved the job of playing a radio puzzle. That is not a job this person wants solved.
+2. **ELSEWHEN — dead.** A century-spanning visual effect does not become useful because the state machine is clever.
+3. **UMBRA — dead.** Solid shadows are a mechanic, not a reason to open a product next week.
+4. **OUTSIDE THE FRAME — dead.** Turning a webpage into a level is a protocol joke with excellent motion design.
+5. **Crew — dead.** A heist costume is still a game.
+6. **Two-Key Machine — dead.** Simultaneous action without a stubborn real-world task is ceremony.
+7. **Split Body — dead.** Shared control is not a use case.
+8. **Possession — dead.** Spatial permissions remain an agent dashboard in a dollhouse.
+9. **Last Witness / REMAINS — dead.** A museum format can matter, but it is not a recurring job a stranger brings on Monday.
+10. **Self-trial / THE OTHER CHAIR — dead.** “AI challenges your thinking” is coach-wrapper sludge.
+11. **Interactive film, puzzle, ritual, instrument, and fictional world — all dead.** No game survives by becoming more cinematic.
 
-Nothing from the radio survives.
+The new bar is a finished artifact someone already needs to make.
 
-## Three new survivors
+## Three useful survivors
 
-### 1. ELSEWHEN
+### 1. SECOND SURFACE
 
-**The object:** A living, side-on glasshouse shown in two centuries at once. The human walks through its ruined present. The agent can touch its thriving past.
+**The object:** A visual poster, infographic, schedule, or one-page report with a second live surface layered over it: the structure a keyboard and screen reader can actually use.
 
-**The product without any protocol language:** A one-player co-op time game with a partner who is always one century behind you. It is a short, premium interactive film people play for the same reason they buy an authored puzzle game: to experience a mechanic they have never felt before.
+**The existing job:** Turn a visually designed one-pager into an accessible web artifact without rebuilding it by hand or flattening it into useless alt text.
 
-**Why WebMCP is obvious:** The browser agent is literally moving objects in the past layer of the same live page while the human is still running through the present, and each move rebuilds the world under the human’s feet.
+**The product without WebMCP:** A focused accessibility-remediation workspace and exporter. Designers, communications teams, public agencies, and accessibility specialists use it every time a visual one-pager needs to go online.
 
-**The ten-second image:** The player falls through a collapsed balcony. In the luminous past beneath the page, the agent plants a seed. A century races across the screen in two seconds; a full tree tears through the ruined present and catches the falling player on a branch.
+**Why WebMCP is obvious:** The browser agent is literally drawing and wiring the invisible screen-reader version on top of the exact live design the human is looking at, while the human keeps control of the visible surface.
 
-**Why it survives:** “My AI planted a tree a hundred years ago and it caught me in the future” is the story. No protocol explanation is required. The mechanic supports an anthology of authored time dioramas, but the first diorama is a complete game.
+**The ten-second image:** A dense flat poster lifts into translucent semantic layers. Headings, images, lists, and links rise off the pixels. A bright reading-order thread stitches through them. The page collapses back unchanged, the user presses Tab, and the original design now responds as a real structured document.
 
-**What the model cannot do:** Move the player, write the story, invent objects, change arbitrary physics, inspect the solution graph, or call a win tool.
+**Why it wins:** It makes an invisible, consequential system visible; divides labor cleanly between human meaning and machine structure; produces a durable artifact; and has an immediate customer with another file tomorrow.
 
-### 2. UMBRA
+### 2. REFLOW
 
-**The object:** A full-screen shadow theatre. The human moves the body; the agent moves the sun. Shadows are solid architecture.
+**The object:** One live web component surrounded by its simultaneous alternate bodies: narrow phone, wide desktop, 200% zoom, reduced motion, keyboard-only, and right-to-left.
 
-**The product without any protocol language:** A co-op puzzle performance where one player controls matter and the other controls every shadow it casts.
+**The existing job:** Find and repair responsive, localization, and accessibility breakage before shipping an interface.
 
-**Why WebMCP is obvious:** The agent is literally swinging the light source on the same live stage while the person moves, turning their changing shadows into floors, doors, and falling walls.
+**The product without WebMCP:** A visual preflight tool for frontend teams.
 
-**The ten-second image:** The human jumps into empty space. The agent rotates the sun; the shadow of an entire tower sweeps across the page, becomes solid beneath the player, and carries them through a stained-glass window.
+**Why WebMCP is obvious:** The agent is literally operating every alternate version of the same live component while the human edits the canonical one, then applies one constrained repair and proves the result across all bodies at once.
 
-**Why it survives:** It has a spectacular visual grammar, immediate controls, and enough combinations for handcrafted levels.
+**The ten-second image:** One page fans into twenty live silhouettes. Broken text and controls flare red. The agent pulls one layout constraint into place and the entire wall snaps clean in a single wave.
 
-**Why it loses:** It is one magnificent physics verb. ELSEWHEN has the same visual force plus causality, narrative, and a dinner story no ordinary lighting puzzle can own.
+**Why it loses:** Importing arbitrary production components safely is the product, not an edge case. Seven days yields a gorgeous house demo and a weak tool for strangers.
 
-### 3. OUTSIDE THE FRAME
+### 3. CLEARFRAME
 
-**The object:** A beautiful editorial webpage that is also a breakable stage. The human controls a tiny runner inside it. The agent can detach and repurpose the page’s own typography, rules, images, and margins.
+**The object:** A video frame with captions treated as spatial objects rather than text burned across the bottom.
 
-**The product without any protocol language:** A browser-native puzzle anthology in which the interface is the level.
+**The existing job:** Time, place, and reflow captions so they remain readable, identify speakers, and do not cover the action.
 
-**Why WebMCP is obvious:** The agent is literally pulling pieces off the same webpage the human is traversing and turning those live elements into the path forward.
+**The product without WebMCP:** A narrow caption-finishing tool for creators, educators, and public communicators.
 
-**The ten-second image:** The runner reaches the edge of an article. The agent tears the forty-foot headline out of the masthead, bends the letters into a staircase, and the human runs up the title while the paragraph below reflows around them.
+**Why WebMCP is obvious:** The agent is literally moving and timing caption blocks on the same live video frame while the human edits the words and watches the cut.
 
-**Why it survives:** It makes the web itself material. The action is instantly legible and impossible-looking.
+**The ten-second image:** A crowded clip begins with a subtitle pile. Caption blocks separate, lock to speaker regions, dodge a moving diagram, and reflow into a clean vertical transcript when the frame narrows.
 
-**Why it loses:** The meta-joke is strongest in the first minute and becomes dependent on “look what a webpage can do.” ELSEWHEN remains a desirable game after every browser reference is removed.
+**Why it loses:** Reliable tracking, transcription, video export, and caption standards create four products. Seven days produces a filter, not a trusted finishing tool.
 
 ---
 
-# The one pick: ELSEWHEN
+# The one pick: SECOND SURFACE
 
-> **ELSEWHEN is a one-player co-op time game: you explore a ruined glasshouse in the present while an AI partner tends the same place a century earlier, and its choices grow into the architecture under your feet.**
+> **SECOND SURFACE turns a visual one-pager into a page people can tab through, hear through a screen reader, and reflow at high zoom—without redesigning the original.**
 
-## The product
+## Why it is useful
 
-The launch object is a complete seven-minute interactive short called **The Falling Garden**.
+A poster can be beautiful to the eye and almost empty to software.
 
-The screen contains one place at two times:
+Flattened visual files lose hierarchy, reading order, relationships, meaningful image descriptions, list structure, and actionable links. A single alt-text paragraph does not restore those things. Rebuilding the artifact as semantic HTML is precise work, and the person who understands the design is rarely the person who wants to hand-tag its invisible structure.
 
-- **Now:** a magnificent ruined glasshouse suspended over a white void. The human controls a small figure crossing broken galleries, dry channels, dead machinery, and gaps where the structure has fallen away.
-- **Then:** the same glasshouse one hundred years earlier—alive, wet, sunlit, and unfinished. The browser agent can inspect and operate a small set of real things there: seed beds, sluice gates, mirrors, and the central clockwork.
+SECOND SURFACE gives them one shared object with two distinct bodies:
 
-The two times are not separate levels. They occupy the same live page and the same geometry. When the agent changes a cause in the past, the page visibly ages that cause forward and replaces the present around the still-moving human.
+- **The human owns the visible surface:** meaning, emphasis, wording, composition, and whether the result says what the design intends.
+- **The agent owns the semantic surface:** regions, roles, groups, labels, reading order, descriptions, and keyboard paths.
 
-Plant a seed and a century-old tree splits the current floor.
+The output is not an audit, score, recommendation list, or approval queue. It is a self-contained accessible web page that can be published.
 
-Turn a sluice and water carves a channel that exists as a canyon in the present.
+The repeated job is concrete:
 
-Rotate a mirror and decades of redirected light grow a living wall across an empty atrium.
+1. Import a one-page visual.
+2. Build its semantic twin.
+3. Test how it reads and reflows.
+4. Correct the structure directly.
+5. Export the finished page.
 
-Wind the central clock and the positions of its ruined gears change beneath the human’s feet.
+The artifact has value after the model leaves.
 
-This is not a simulation platform. Every cause and consequence is authored. The model chooses between meaningful causes; it does not generate the world.
+## Who uses it tomorrow
+
+- A freelance designer publishing an event poster as a real web page instead of an image.
+- A communications team remediating a visual schedule before posting it.
+- An accessibility specialist turning an infographic into structured reading and navigation.
+- A public-interest publisher making a one-page report usable by keyboard, screen reader, and high zoom.
+
+They return for the next poster, schedule, infographic, diagram, or one-page report. The commercial product charges per export or for a team workspace. The seven-day release needs neither billing nor accounts to prove that job.
+
+The public demo uses a wholly fictional exhibition poster with invented copy, dates, illustrations, and links. No private story, person, organization, or sensitive document is required.
 
 ## The WebMCP sentence
 
-> **Your browser agent is literally rearranging the past version of the same live world while you play in its present, so its tool calls rewrite the page around your moving character.**
+> **The agent is literally drawing and wiring the invisible screen-reader page on top of the exact live poster the human is looking at—region by region, role by role, and reading step by reading step.**
 
-A normal site can play a scripted transformation or embed its own chatbot. ELSEWHEN gives the user’s existing browser agent an independent, stateful role as player two inside the page that is already open. The human has present-tense movement. The agent has past-tense verbs. Both act on one session at the same time.
+That sentence is the mechanism.
 
-Remove the registered tools from the challenge build and the past becomes untouchable. The first broken span cannot be crossed. There is no second player and no game.
+A normal upload checker can report issues. A chatbot can suggest alt text. Neither gives the user’s existing browser agent a constrained editing body inside the currently open design. In SECOND SURFACE, the person keeps working on pixels while their agent constructs real semantic nodes in the same session. Every agent action changes the live page, the keyboard path, and the exported HTML.
 
-Remove WebMCP from the world entirely and the product still lives: the past role can be occupied by a native model adapter or a remote human. The time duet, authored level, audience, and commercial object do not depend on the protocol.
+Remove the registered tools from the challenge build and the agent cannot create a region, assign a heading, group a list, attach a description, or wire the reading path. The visible design remains a flat surface. The product’s core transformation is gone.
+
+Remove WebMCP from the world and the product still deserves to exist. The same semantic model can be driven by a native model adapter or by a human accessibility specialist. The job, editor, previews, export, customers, and finished artifact survive.
 
 ## The ten-second wow
 
-The submission opens here. No title animation. No architecture slide. No chat transcript.
+No score screen. No chat. No checklist.
 
-1. **0.0–1.5 seconds:** The human sprints across a ruined balcony. It breaks. The figure falls.
-2. **1.5–3.0 seconds:** A diagonal seam peels the page open, revealing the same atrium in its luminous past.
-3. **3.0–4.5 seconds:** The agent invokes `plant_seed` in the bed directly below the falling figure.
-4. **4.5–7.5 seconds:** Roots race under glass. The scene ages one hundred years in a single continuous wipe. A vast tree erupts through the present ruin.
-5. **7.5–9.0 seconds:** A branch catches the human mid-fall. The player never stops moving and runs up the living bridge.
-6. **9.0–10.0 seconds:** **YOU PLAY NOW. YOUR AGENT PLAYS THEN.**
+1. **0–2 seconds:** A dense fictional exhibition poster fills the browser: title, date, map, schedule, illustration, and three links. It is one flat visual.
+2. **2–5 seconds:** The agent calls `trace_regions`. The poster lifts apart into translucent planes. Text blocks, images, lists, and actions rise from their exact pixel locations as real semantic regions.
+3. **5–7 seconds:** The agent calls `set_reading_path`. A bright thread races through the layers, catches a skipped date, loops the schedule in correct order, and terminates on the three actions.
+4. **7–9 seconds:** The layers collapse back into the untouched design. The human presses Tab; focus travels through the actual poster in the same order the thread just showed.
+5. **9–10 seconds:** The page reflows into a clean large-text reading view. **ONE DESIGN. TWO SURFACES.**
 
-The transformation is not video and not a canned cutscene. The tree grows from the bed the agent selected, its geometry reflects the current sluice and light state, and it only catches the human if the live positions align.
+The x-ray is not decorative. Every floating plane is a real node in the semantic tree. Every segment of the thread is the exported reading order. The cinematic image is the work becoming visible.
 
 ## The core loop
 
-### 1. Enter the present
+### 1. Import one visual
 
-The human moves, jumps, climbs, and places a chalk beacon on an unreachable destination. There is no prompt box in the product. The page makes the immediate physical need visible.
+The user drops a single SVG, PNG, or JPEG onto the page. The file stays in the browser. The app creates a stable canvas revision and extracts candidate text and geometry where available.
 
-### 2. Open the past
+The launch product is intentionally one page. It does not pretend to remediate a website, application, book, or document archive.
 
-The agent surveys the corresponding earlier zone through page tools. The page peels along the time seam so the human can watch the other operator’s century without surrendering control of the present.
+### 2. Inspect both surfaces
 
-### 3. Choose one cause
+The human sees the original design at full fidelity.
 
-The agent has local evidence and a small, concrete verb set. It can plant, redirect water, rotate light, or wind the mechanism at authored anchors. Each action spends one of three **echoes**. There is no arbitrary “change world” tool.
+The agent calls `inspect_surface` and receives stable candidate IDs, extracted text spans, normalized bounds, existing links, and unresolved visual regions. It does not receive a prewritten accessibility answer.
 
-### 4. Watch consequence become matter
+### 3. Build the semantic twin
 
-The deterministic causal graph advances the changed object through a century. Past color flows across the page, geometry morphs, collision surfaces rebuild, and the present accepts the new state without reloading.
+The agent traces meaningful regions, assigns constrained semantic roles, groups related regions, and builds a reading path. Each operation appears immediately in the x-ray above the same design.
 
-### 5. Move through the rewrite
+The agent can work in batches, but every node remains individually addressable and correctable.
 
-The human uses the changed architecture immediately. Position and timing still matter. A correct cause used at the wrong place can create a beautiful route that misses the player.
+### 4. Add meaning without inventing it
 
-### 6. Braid causes
+Visible text is bound to its source region. Images and diagrams receive bounded descriptions tied to visible evidence IDs. Unclear content is marked **NEEDS HUMAN MEANING**, not guessed.
 
-The final chamber requires three consequences to coexist: water must reach the planted bed, a mirror must feed it light, and the clock must lift the resulting root bridge. The agent controls the causes; the human controls where and when the present needs them.
+The human edits wording and intent directly on the region. This is editing an artifact, not approving a queue of agent requests.
 
-### 7. Close the century
+### 5. Test the result as users encounter it
 
-The human crosses the restored crown of the glasshouse and rings its final bell. The page collapses both eras into one stained-glass timeline: a compact replay of every cause, every resulting structure, and the path the human took through them.
+The same page switches instantly among four real views:
 
-That braid is the shareable artifact. It is not a tool log.
+- **Visual:** the original design.
+- **X-ray:** semantic regions, hierarchy, labels, and reading path.
+- **Keyboard:** focus order and actionable targets.
+- **Reflow:** the structured document at narrow width and high zoom.
+
+A linear screen-reader transcript exposes exactly what the exported semantic tree contains. Missing, duplicated, circular, or unreachable regions remain visibly unresolved.
+
+### 6. Export one finished object
+
+The human clicks **EXPORT ACCESSIBLE PAGE**.
+
+The download is a self-contained HTML artifact containing:
+
+- the original visual layer, hidden from assistive technology;
+- a semantic HTML tree with headings, paragraphs, lists, images, descriptions, and links;
+- visible keyboard focus mapped to the original regions;
+- a reflow reading view;
+- embedded source assets;
+- a machine-readable remediation manifest.
+
+Export is a human control. The model cannot publish or certify the result.
 
 ## The visual object
 
-One screen. One diorama. No dashboard, cards, sidebars, chat bubbles, agent avatar, permissions panel, terminal, minimap, inventory, or developer chrome.
+The product is an operating table, not a dashboard.
 
-The glasshouse is a hand-authored 2D vector stage with depth from layered panes:
+The imported design fills the screen edge to edge. A single vertical **surface control** moves between Visual, X-ray, Keyboard, and Reflow. There is no agent avatar, chat pane, activity feed, issue table, card grid, compliance score, or green confetti.
 
-- The **present** is bone white, charcoal, oxidized green, and fractured transparent glass.
-- The **past** is deep cobalt, wet black, chlorophyll green, and hot gold.
-- The **time seam** is a moving diagonal pane, not a split-screen divider.
-- Causal changes travel from the agent’s past through the seam into the human’s present as one uninterrupted physical transformation.
+The X-ray has one visual grammar:
 
-The human remains crisp and solid during a rewrite. The old present becomes a faint afterimage for one second, making the changed history readable without a diagram.
+- **Gold planes:** headings and text.
+- **Cobalt planes:** meaningful images and diagrams.
+- **Green planes:** lists and grouped relationships.
+- **White frames:** links and actions.
+- **A single bright thread:** reading order.
+- **Red open edges:** unresolved meaning or broken structure.
 
-Every major effect is made from authored vector paths, masks, transforms, particles, and collision-state swaps. No generated image, generated video, fake loading sequence, or 3D asset pipeline is required.
+Moving the surface control does not navigate away. The original and semantic twin occupy the same coordinates and remain visibly coupled.
 
-The agent’s presence is visible only as action: soil depresses, a gate turns, a mirror clicks, the clock winds, and history arrives.
+When the agent changes a role, the region physically changes depth and color. When it groups schedule items, the planes pull into one bracket. When it rewires reading order, the thread unthreads and stitches itself again. When the human corrects a region, the semantic tree and all previews update in the same frame.
 
-## The six tools
+The result should look like the hidden architecture of the poster has risen through the glass.
 
-The launch chapter registers exactly six narrow tools. IDs and enum values come from the current session. Every response carries a revision. Every mutation is server-validated and idempotent.
+## The seven named tools
 
-### `reveal_past`
+The launch page registers seven narrow tools. They mutate a versioned semantic document, never the source pixels. All IDs come from the live session. All writes are schema-constrained, server-validated, and idempotent.
 
-`reveal_past({ zoneId })`
+### `inspect_surface`
 
-Opens the earlier version of one currently reachable zone. It returns its past anchor IDs and the human’s present beacon projected into that earlier geometry. It cannot reveal future zones or solution paths.
+`inspect_surface({ revision, scope })`
 
-### `survey_anchor`
+Returns canvas dimensions, candidate region IDs, extracted text, normalized bounds, existing link targets, and unresolved areas. It does not infer roles or descriptions.
 
-`survey_anchor({ anchorId })`
+### `trace_regions`
 
-Returns the anchor’s physical state, allowed local actions, and visible dependencies. It does not return downstream consequences or say which action is correct.
+`trace_regions({ revision, regions[] })`
 
-### `plant_seed`
+Creates one or more semantic regions from candidate IDs or normalized bounds. Regions snap to detected geometry and appear immediately in the X-ray. The tool cannot alter, crop, or regenerate the source.
 
-`plant_seed({ bedId, species })`
+### `assign_semantics`
 
-Plants one of a small enumerated set of authored species in an empty past bed, spends an echo, and triggers the century-growth transformation on the shared page.
+`assign_semantics({ revision, regionId, role, level, sourceTextIds[] })`
 
-### `turn_sluice`
+Assigns an enumerated HTML role and optional heading level. Text must come from source text IDs or remain explicitly human-authored. Invalid hierarchy stays unresolved.
 
-`turn_sluice({ gateId, notch })`
+### `group_regions`
 
-Moves one past water gate to an enumerated notch, spends an echo, and advances the authored water and erosion state into the present.
+`group_regions({ revision, parentRole, childRegionIds[], relationship })`
 
-### `rotate_mirror`
+Creates lists, figures, captions, sections, and other bounded relationships. It cannot group overlapping or contradictory nodes without returning a visible conflict.
 
-`rotate_mirror({ mirrorId, notch })`
+### `set_reading_path`
 
-Changes one past light path, spends an echo, and advances its long-term growth or heat consequence into the present.
+`set_reading_path({ revision, orderedRegionIds[] })`
 
-### `wind_orrery`
+Sets the linear reading and keyboard sequence. It rejects missing actionable regions, duplicates, cycles, and stale revisions.
 
-`wind_orrery({ turns })`
+### `describe_visual`
 
-Advances the glasshouse’s past clockwork by a bounded number of turns, spends an echo, and repositions its century-later ruins.
+`describe_visual({ revision, regionId, description, evidenceRegionIds[] })`
 
-There is no `solve`, `generate`, `move_player`, `set_position`, `edit_scene`, `run_javascript`, or free-text mutation tool.
+Adds a bounded short or long description to a meaningful visual. Every factual phrase must point to visible evidence regions. Unverifiable details are rejected or marked unresolved.
+
+### `run_access_preview`
+
+`run_access_preview({ revision, mode })`
+
+Activates X-ray, Keyboard, Reflow, or linear transcript mode on the same live page and returns deterministic structural failures. It does not issue a compliance grade.
+
+There is no `fix_all`, `make_accessible`, `generate_page`, `publish`, `certify`, `change_design`, or arbitrary DOM tool.
 
 ## What the model may not do
 
-The model is the other temporal operator, not the author, engine, director, or judge.
+The model is a semantic builder. It is not a designer, copywriter, auditor of record, or publisher.
 
 It may not:
 
-- move, teleport, stop, or kill the human’s figure;
-- touch the present directly;
-- create an object, species, tool, coordinate, rule, or line of story;
-- write arbitrary HTML, CSS, JavaScript, SVG, or physics values;
-- inspect the causal solution graph or preview a consequence before choosing it;
-- recover a spent echo except through an authored checkpoint;
-- invoke hidden controls or bypass zone reachability;
-- generate art, audio, dialogue, or endings;
-- turn a failure into success with prose;
-- ring the final bell.
+- alter source pixels, colors, typography, layout, wording, dates, or links;
+- invent text that is not visible in the source or explicitly written by the human;
+- infer names, identities, intent, data values, or relationships that the artifact does not show;
+- mark a visual decorative merely to remove an unresolved warning;
+- omit inconvenient regions from the reading path;
+- create arbitrary HTML, ARIA attributes, JavaScript, or CSS;
+- hide structural conflicts or convert uncertainty into a pass;
+- claim legal compliance or accessibility certification;
+- export, upload, share, or publish the artifact;
+- overwrite a human correction with a stale revision.
 
-The server owns truth. The authored causal graph owns consequences. The human owns movement. The model owns a small set of irreversible past-tense choices.
+When the model does not know what a region means, the correct output is a red open edge labeled **NEEDS HUMAN MEANING**.
 
-## Why this is a product without the hackathon
+Human sovereignty is concrete: the original design never changes, factual descriptions remain editable, direct edits outrank agent revisions, and only the human exports.
 
-The category is **one-player co-op**: games designed around an intelligent partner who is present whenever the player is.
+## Why this beats 2,000 form-fillers
 
-The sell is not “AI can use a website.” The sell is “your partner lives one hundred years behind you.”
+Most entries will let an agent complete the same visible controls a human already has.
 
-The Falling Garden is free and complete. Further releases are paid, self-contained time dioramas with new causal grammars:
+SECOND SURFACE gives the agent a different body.
 
-- a glacier where the agent shapes snowfall decades before the human crosses the melt;
-- a theater where the agent stages opening night and the human explores its abandoned final performance;
-- a city block where the agent plants foundations and the human traverses the skyline they produced.
+The human works on appearance. The agent works on semantics. Those two surfaces occupy the same page, update each other live, and culminate in an artifact neither surface can produce alone.
 
-Those are future commercial objects, not dependencies of the launch. The first game ends cleanly after seven minutes and contains no locked menu, empty chapter grid, or “coming soon” door.
+The agent does not fill a form about accessibility. It constructs the accessibility tree.
 
-With every OpenAI mark removed, the Product Hunt line is:
+The demo does not celebrate a tool call. It reveals an invisible page rising out of a visible one, then proves that the keyboard and reading views are real.
 
-> **A co-op game with a partner one century behind you.**
+The judge’s retelling is:
 
-The hero GIF is the tree catching the player. Strangers understand the desire before they know who operates the past.
+> “The AI built the hidden screen-reader version directly on top of the poster, and you could watch the reading path stitch itself through the design.”
 
-## Why this beats the field
-
-Two thousand entries will show an agent completing an existing web task.
-
-ELSEWHEN gives the agent an impossible physical role. The agent does not fill, fetch, recommend, approve, or summarize. It occupies another century of the page.
-
-The page does not merely report a tool result. It ages that result through one hundred years of authored consequence and replaces the live world around a moving person.
-
-The judge’s retelling is one sentence:
-
-> “The AI planted a seed in the past on the same page, and a hundred-year-old tree grew into the present and caught the player.”
-
-That is the product, the WebMCP explanation, and the demo payoff at once.
+That is useful, visual, technically legible, and impossible to confuse with an approval desk.
 
 ## The seven-day ship
 
-The seven-day object is **The Falling Garden**, not an engine, editor, platform, season, or pitch deck.
+Ship one complete converter for one-page visual artifacts.
 
 ### Scope lock
 
-- One side-on glasshouse with four connected zones.
-- One human move set: run, jump, climb, place beacon.
-- One deterministic causal graph with four mutable anchors.
-- Three echoes per checkpoint.
-- Six registered tools.
-- Three major century transformations: tree, water, and clockwork-light.
-- One opening, one escalating middle, one causal-braid finale, one success ending, and authored failure states.
-- One short calibration scene that proves the agent can see and operate every tool before play begins.
-- One-click reset to the latest authored checkpoint.
-- One shareable final braid.
-- Keyboard and touch controls, captions, high contrast, and reduced-motion state swaps.
-- No login, profile, billing, level selector, editor, procedural generation, or multiplayer infrastructure.
+- Input: one SVG, PNG, or JPEG.
+- Output: one self-contained accessible HTML file and remediation manifest.
+- One canvas with direct region correction.
+- Four real views: Visual, X-ray, Keyboard, and Reflow.
+- Seven registered tools.
+- Semantic roles limited to document, section, heading, paragraph, list, list item, figure, caption, image, link, and decorative.
+- One bounded short description and one bounded long description per meaningful visual.
+- Deterministic validation for missing regions, invalid heading hierarchy, broken groups, duplicated order, unreachable actions, missing labels, and stale revisions.
+- Local file handling with no account, cloud library, billing, team workflow, or publication system.
+- One polished fictional demo artifact plus support for a stranger’s own one-pager.
+
+### Explicitly out
+
+- PDF, slide deck, multipage document, video, and live-site crawling.
+- Dynamic applications, forms, authentication, and arbitrary JavaScript.
+- Automated certification or a universal compliance score.
+- Multilingual OCR promises.
+- Generated redesigns.
+- Collaboration, comments, assignment, approval, and ticketing.
+- A general accessibility platform.
 
 ### Build order
 
-1. Freeze the four-zone map, causal graph, valid tool inputs, echo economy, failure states, and ending.
-2. Implement the session reducer and exhaustively test every state transition without a model or animation.
-3. Implement human movement and the present collision maps.
-4. Draw both authored states of each zone and the three hero transformation sequences.
-5. Bind the six tools to the reducer, live page revisions, and visible state changes.
-6. Add calibration, checkpoints, unsupported-browser handling, accessibility modes, and the final braid.
-7. Run complete sessions with the actual browser agent and first-time humans; remove every moment that needs maker narration.
-8. Host it, publish the clean repository, and cut a sub-three-minute video that opens on the falling-tree shot.
+1. Freeze the semantic document schema, region model, revision rules, export contract, and deterministic failures.
+2. Build import, rendering, direct region editing, and the self-contained HTML exporter without a model.
+3. Build the actual keyboard, reflow, and linear transcript views against the exported semantic tree.
+4. Build the X-ray from those same nodes so the cinematic layer can never diverge from the artifact.
+5. Register the seven tools and bind each mutation to visible geometry, revision handling, and undo.
+6. Add raster candidate extraction and snapping; keep raw normalized bounds as the correction path.
+7. Test with structurally different one-pagers, keyboard-only navigation, high zoom, and the actual browser agent.
+8. Cut every feature that does not improve the imported artifact, the exported artifact, or the ten-second semantic-rise shot.
+9. Host it, publish the repository, and open the video on the transformation rather than an explanation.
 
 ### Definition of complete
 
-A first-time player can open the page, connect the second temporal operator, learn both roles, reach an ending, understand every success or failure, reset, and replay without the maker speaking.
+A stranger can import a one-page design, let their browser agent construct its semantic twin, inspect and correct the result, navigate it by keyboard, read its linear representation, reflow it, export it, and open the exported file without the maker present.
 
-Every control works. Every tool changes visible matter. Every consequence is authored. Every route terminates. There is no placeholder content and no promised platform.
+The export contains real structured HTML. Every X-ray node corresponds to that HTML. Every unresolved issue remains visible. No part of the core path says “coming soon.”
 
 ## Risks and hard answers
 
-### The causal system could explode in scope
+### “This is just AI alt text”
 
-Do not build a general time simulator. Build a finite reducer with four anchors and authored cross-products. Each valid combination maps to known vector geometry, collision data, and animation. The illusion is vast; the state space is deliberately small.
+Alt text is one field. SECOND SURFACE builds regions, hierarchy, groups, relationships, descriptions, actions, reading order, focus behavior, and reflow. Never pitch the description tool first.
 
-### Model latency could break the fall
+### The model will misread geometry
 
-Entering a past operation puts the present into a visible **time shear**: the human keeps lateral control while vertical motion eases to one-quarter speed. The fall resumes at full speed when the page receives a tool result. Thinking delay becomes cinematic tension, not a network penalty.
+`inspect_surface` returns candidate IDs and extracted bounds. `trace_regions` snaps to those candidates. Raw coordinates remain bounded and visible. The human can drag any edge directly. Geometry is never accepted invisibly.
 
-### The model could make a bad choice
+### The model will invent meaning
 
-Bad choices create authored, playable consequences. They do not corrupt the session. Each checkpoint restores the echo budget and causal state. Tool schemas enumerate valid targets, so the model can be wrong but cannot be nonsensical.
+Descriptions require evidence-region IDs. Source text is immutable. Unsupported details remain unresolved. The product rewards an honest red edge over fluent fiction.
 
-### The demo could look pre-scripted
+### A beautiful X-ray could become accessibility theater
 
-The human places the beacon and enters the fall from a visibly chosen position. The agent selects a bed from live `reveal_past` results. The tree emerges from that bed and its branch alignment uses the current water and mirror state. A second run from another position produces a different catch or a miss.
+The X-ray is rendered from the exact semantic nodes used by Keyboard, Reflow, transcript, and export. It has no separate animation model. If a plane looks correct but the exported HTML is wrong, that is a product failure.
 
-### The WebMCP role could still require explanation
+### The export could imply certification
 
-The interface labels the temporal seam **OTHER OPERATOR — 100 YEARS EARLIER**. The human controls remain on the present side. Every agent mutation visibly begins behind the seam and propagates into the human’s side. The ten-second caption states the whole mechanism: **YOU PLAY NOW. YOUR AGENT PLAYS THEN.**
+Never issue a compliance badge or legal claim. Export a structured artifact plus an explicit unresolved manifest. The product performs remediation work and deterministic checks; it does not replace user testing or an accessibility specialist.
 
-### It could become another AI game gimmick
+### Raster input is unreliable
 
-The authored level must work as a short film with interaction: a clear opening image, escalating transformations, a final braid, and an ending worth reaching. AI availability solves the second-player problem; it is not the content.
+The first-class path is clean SVG. Raster support uses candidate extraction, visible confidence, snapping, and direct correction. No OCR result silently becomes source truth.
 
-### One chapter could look unfinished
+### Private files could leak
 
-There is no chapter menu. The site presents one titled game, starts it, ends it, and offers replay. A seven-minute short can be complete in the same way a short film is complete.
+Source assets remain local to the page and are embedded into the export locally. The product states clearly that the user’s chosen browser agent can inspect the live canvas during the session. There is no background upload, corpus, or account history.
 
-### The visual could miss “cinematic”
+### WebMCP support is early
 
-Spend the visual budget on one diorama and three transformations, not breadth. The tree shot is the quality gate. Until the century-growth wipe, root fracture, branch catch, camera response, and collision all read as one continuous event, nothing peripheral gets built.
+Capability detection is the front door. Unsupported browsers receive the same direct semantic editor with no fake agent mode. The semantic schema and editor remain valuable with a native model adapter or a human operator.
 
-### A normal embedded model could also operate the past
+### A normal product could embed its own model
 
-Correct—and that is why the product survives the protocol. In the challenge build, WebMCP is still load-bearing because it gives the user’s existing agent the role without an in-product chatbot or model integration. The protocol is replaceable. The desire is not.
+Correct. That is why SECOND SURFACE survives the challenge. WebMCP is still load-bearing in this build because it turns the user’s existing agent into the semantic operator without adding an in-product chatbot. The product is the two-surface editor and the exported page, not the transport.
+
+### Seven days could produce a broad, untrusted accessibility suite
+
+Do not build a suite. Build one excellent transformation: one visual page becomes one structured web page, visibly and verifiably.
 
 ## God-tier bar
 
 **Pass.**
 
-No OpenAI logo. No MCP acronym. No agent dashboard. No technical narration.
+With every OpenAI mark removed, the launch line is:
 
-A ruined glasshouse. A falling figure. A seed planted one century earlier. A tree aging into existence fast enough to catch them.
+> **Give every visual page a surface people can hear, tab through, and reflow.**
 
-People click because they want to feel that happen under their hands.
+The hero image is not an agent. It is a flat poster lifting into its hidden structure.
 
-Build ELSEWHEN. Nothing else gets the week.
+People come because they need the exported page next week. They return because there is always another visual artifact that should not remain a picture to everyone else.
+
+Build SECOND SURFACE. Nothing else gets the week.
