@@ -1,388 +1,456 @@
-# BRIEF — SECOND SURFACE
+# BRIEF — BOTTOM LINE
 
 ## Murder board
 
-The category changed. Entertainment is no longer eligible.
+The last concept was niche work dressed in cinematic motion. Kill it cleanly.
 
-1. **NIGHT SIGNAL — dead.** It solved the job of playing a radio puzzle. That is not a job this person wants solved.
-2. **ELSEWHEN — dead.** A century-spanning visual effect does not become useful because the state machine is clever.
-3. **UMBRA — dead.** Solid shadows are a mechanic, not a reason to open a product next week.
-4. **OUTSIDE THE FRAME — dead.** Turning a webpage into a level is a protocol joke with excellent motion design.
-5. **Crew — dead.** A heist costume is still a game.
-6. **Two-Key Machine — dead.** Simultaneous action without a stubborn real-world task is ceremony.
-7. **Split Body — dead.** Shared control is not a use case.
-8. **Possession — dead.** Spatial permissions remain an agent dashboard in a dollhouse.
-9. **Last Witness / REMAINS — dead.** A museum format can matter, but it is not a recurring job a stranger brings on Monday.
-10. **Self-trial / THE OTHER CHAIR — dead.** “AI challenges your thinking” is coach-wrapper sludge.
-11. **Interactive film, puzzle, ritual, instrument, and fictional world — all dead.** No game survives by becoming more cinematic.
+1. **SECOND SURFACE — dead.** A specialist remediation task is not a weekly adult problem, and an accessibility x-ray does not create demand.
+2. **REFLOW — dead.** Responsive preflight is a developer tool with an import problem.
+3. **CLEARFRAME — dead.** Caption finishing is four hard media products hiding under one animation.
+4. **NIGHT SIGNAL — dead.** A radio game is not useful work.
+5. **ELSEWHEN — dead.** A time game is not useful work.
+6. **UMBRA — dead.** A shadow game is not useful work.
+7. **OUTSIDE THE FRAME — dead.** A webpage game is not useful work.
+8. **Threshold and every approval desk — dead.** Waiting for a human click is not a product insight.
+9. **Possession and every permissions dollhouse — dead.** Spatializing an agent dashboard does not make it useful.
+10. **Self-trial and every AI coach — dead.** Advice in a character voice is still advice in chat.
+11. **Generic form filling — dead for the pick.** It is useful, obvious, and exactly what the field will submit two thousand times.
+12. **“Upload documents and get a summary” — dead.** A paragraph is not a decision and cannot be audited against the paper.
+13. **Bill pay — dead.** The model must never move money, open an account, use credentials, or impersonate the user.
+14. **Expense dashboard — dead.** This is not budgeting, categorization, recurring finance software, or another place to maintain data.
 
-The new bar is a finished artifact someone already needs to make.
+The winning object must accept a mess a normal adult already has and return a decision they can defend.
 
 ## Three useful survivors
 
-### 1. SECOND SURFACE
+### 1. BOTTOM LINE
 
-**The object:** A visual poster, infographic, schedule, or one-page report with a second live surface layered over it: the structure a keyboard and screen reader can actually use.
+**The existing job:** Reconcile an invoice, statement, receipt, refund, payment confirmation, and screenshot that all describe the same money differently.
 
-**The existing job:** Turn a visually designed one-pager into an accessible web artifact without rebuilding it by hand or flattening it into useless alt text.
+**The object:** A live paper table where source lines lift out of their files, matching charges and payments physically join, credits cancel visibly, and the human reduces the mess to one source-linked decision sheet.
 
-**The product without WebMCP:** A focused accessibility-remediation workspace and exporter. Designers, communications teams, public agencies, and accessibility specialists use it every time a visual one-pager needs to go online.
+**Why a normal adult uses it tomorrow:** They received a bill, renewal, refund, reimbursement, card statement, or service invoice and cannot tell what remains to act on without reading every line twice.
 
-**Why WebMCP is obvious:** The browser agent is literally drawing and wiring the invisible screen-reader version on top of the exact live design the human is looking at, while the human keeps control of the visible surface.
+**Why WebMCP is obvious:** The browser agent is literally lifting line items from every local file on the same live table, snapping the same charge, payment, and credit together while the human decides which lines count.
 
-**The ten-second image:** A dense flat poster lifts into translucent semantic layers. Headings, images, lists, and links rise off the pixels. A bright reading-order thread stitches through them. The page collapses back unchanged, the user presses Tab, and the original design now responds as a real structured document.
+**The ten-second image:** Five crooked documents hit the table. Forty money lines rise from their exact source positions. Equal references attract; an invoice locks to its card charge; a refund ribbon crosses the charge and cancels part of it; a duplicate folds underneath. The pile collapses into one sheet. The human swipes one uncertain line to **ASK**, and the amount to act on changes.
 
-**Why it wins:** It makes an invisible, consequential system visible; divides labor cleanly between human meaning and machine structure; produces a durable artifact; and has an immediate customer with another file tomorrow.
+**Why it wins:** The job is weekly, the input is already sitting in Downloads, cross-file matching is a real second body, the visual transformation is the work itself, and the export remains useful after the agent leaves.
 
-### 2. REFLOW
+### 2. ONE CASE
 
-**The object:** One live web component surrounded by its simultaneous alternate bodies: narrow phone, wide desktop, 200% zoom, reduced motion, keyboard-only, and right-to-left.
+**The existing job:** Turn 3–10 files about one adult decision into a chronology, shared facts, contradictions, open questions, and one source-linked conclusion.
 
-**The existing job:** Find and repair responsive, localization, and accessibility breakage before shipping an interface.
+**The object:** A single case sheet assembled from emails, PDFs, screenshots, notices, and receipts.
 
-**The product without WebMCP:** A visual preflight tool for frontend teams.
+**Why a normal adult uses it tomorrow:** They need to decide whether to accept a repair estimate, challenge a fee, answer a landlord notice, submit a reimbursement, or choose between two service options.
 
-**Why WebMCP is obvious:** The agent is literally operating every alternate version of the same live component while the human edits the canonical one, then applies one constrained repair and proves the result across all bodies at once.
+**Why WebMCP is obvious:** The agent is literally linking the same date, amount, promise, and reference across every document on the live page while the human marks what the decision is.
 
-**The ten-second image:** One page fans into twenty live silhouettes. Broken text and controls flare red. The agent pulls one layout constraint into place and the entire wall snaps clean in a single wave.
+**The ten-second image:** A paper pile spreads into a timeline. Repeated facts fuse into one spine. Contradictions pull apart in red. One unresolved question remains standing while the rest folds into a one-page case.
 
-**Why it loses:** Importing arbitrary production components safely is the product, not an edge case. Seven days yields a gorgeous house demo and a weak tool for strangers.
+**Why it loses:** “Any pile, any decision” destroys the schema. The product becomes a generic document summarizer precisely when trust matters most.
 
-### 3. CLEARFRAME
+### 3. SOURCEFORM
 
-**The object:** A video frame with captions treated as spatial objects rather than text burned across the bottom.
+**The existing job:** Transcribe the same facts from a local profile and source documents into a long form without retyping them or losing provenance.
 
-**The existing job:** Time, place, and reflow captions so they remain readable, identify speakers, and do not cover the action.
+**The object:** A live form with every mapped field tethered to the exact source line that supplied it.
 
-**The product without WebMCP:** A narrow caption-finishing tool for creators, educators, and public communicators.
+**Why a normal adult uses it tomorrow:** Rental, insurance, education, benefits, and visa-adjacent paperwork still demand repeated mechanical transcription.
 
-**Why WebMCP is obvious:** The agent is literally moving and timing caption blocks on the same live video frame while the human edits the words and watches the cut.
+**Why WebMCP is obvious:** The agent is literally mapping facts from the local source page into fields on the same live form while the human keeps sole control of ambiguous answers, signature, and send.
 
-**The ten-second image:** A crowded clip begins with a subtitle pile. Caption blocks separate, lock to speaker regions, dodge a moving diagram, and reflow into a clean vertical transcript when the frame narrows.
+**The ten-second image:** A forty-field form opens beside three source papers. Provenance threads fly from source lines into mechanical fields. Ambiguous questions remain empty and rise toward the human.
 
-**Why it loses:** Reliable tracking, transcription, video export, and caption standards create four products. Seven days produces a filter, not a trusted finishing tool.
+**Why it loses:** It is the best version of the most obvious WebMCP entry. The result still looks like a form being filled.
 
 ---
 
-# The one pick: SECOND SURFACE
+# The one pick: BOTTOM LINE
 
-> **SECOND SURFACE turns a visual one-pager into a page people can tab through, hear through a screen reader, and reflow at high zoom—without redesigning the original.**
+> **BOTTOM LINE turns 3–10 local money documents into one source-linked decision sheet where charges, payments, credits, duplicates, and unexplained differences finally reconcile.**
 
 ## Why it is useful
 
-A poster can be beautiful to the eye and almost empty to software.
+Money paperwork rarely arrives as one coherent object.
 
-Flattened visual files lose hierarchy, reading order, relationships, meaningful image descriptions, list structure, and actionable links. A single alt-text paragraph does not restore those things. Rebuilding the artifact as semantic HTML is precise work, and the person who understands the design is rarely the person who wants to hand-tag its invisible structure.
+An invoice says one total. A card statement abbreviates the merchant and posts a different date. A receipt shows tax and tip. An email promises a credit. A screenshot shows a partial refund. A later invoice repeats a line under a new reference.
 
-SECOND SURFACE gives them one shared object with two distinct bodies:
+The adult job is not “summarize these PDFs.” It is:
 
-- **The human owns the visible surface:** meaning, emphasis, wording, composition, and whether the result says what the design intends.
-- **The agent owns the semantic surface:** regions, roles, groups, labels, reading order, descriptions, and keyboard paths.
+- identify every amount that matters;
+- determine which appearances are the same money rather than additional money;
+- connect an obligation to its payment;
+- connect a charge to its credit or adjustment;
+- expose partial, duplicate, and conflicting amounts;
+- decide which lines count now, which are settled, and which require a question;
+- preserve enough source evidence to explain the decision later.
 
-The output is not an audit, score, recommendation list, or approval queue. It is a self-contained accessible web page that can be published.
+BOTTOM LINE makes that job one object.
 
-The repeated job is concrete:
+It does not provide financial advice. It does not decide legal obligation. It does not call a charge fraudulent or a bill valid. It lets a person reconcile evidence and state their own decision without losing the paper trail.
 
-1. Import a one-page visual.
-2. Build its semantic twin.
-3. Test how it reads and reflows.
-4. Correct the structure directly.
-5. Export the finished page.
+## Who opens it next Tuesday
 
-The artifact has value after the model leaves.
+- Someone comparing a service invoice, card charge, receipt, and refund email.
+- A renter reconciling a deposit statement against receipts and prior payments.
+- A freelancer matching an invoice, partial payment, processor screenshot, and expense receipt.
+- Someone reducing a fictional medical-style bill and payment notice to amounts and questions without asking the model to interpret care.
+- Anyone staring at several files that should answer one question: **What amount am I actually acting on, and why?**
 
-## Who uses it tomorrow
+They return whenever a bill, statement, reimbursement, renewal, refund, or disputed fee arrives fragmented across files.
 
-- A freelance designer publishing an event poster as a real web page instead of an image.
-- A communications team remediating a visual schedule before posting it.
-- An accessibility specialist turning an infographic into structured reading and navigation.
-- A public-interest publisher making a one-page report usable by keyboard, screen reader, and high zoom.
+The durable business is simple: charge per finished pack or for unlimited local packs. The seven-day object needs no account or billing. Usefulness is proven when a stranger imports their own files and exports a decision sheet.
 
-They return for the next poster, schedule, infographic, diagram, or one-page report. The commercial product charges per export or for a team workspace. The seven-day release needs neither billing nor accounts to prove that job.
+The public demo uses only fictional documents:
 
-The public demo uses a wholly fictional exhibition poster with invented copy, dates, illustrations, and links. No private story, person, organization, or sensitive document is required.
+- a generic service invoice;
+- a generic card statement;
+- a payment receipt;
+- a credit confirmation;
+- a screenshot showing a partial refund.
+
+No real person, company, account, wallet, credential, or medical story appears.
 
 ## The WebMCP sentence
 
-> **The agent is literally drawing and wiring the invisible screen-reader page on top of the exact live poster the human is looking at—region by region, role by role, and reading step by reading step.**
+> **The agent is literally lifting every amount, date, and reference out of all the local files on the same live table, then snapping repeated charges, payments, and credits together while the human keeps or kills the lines.**
 
-That sentence is the mechanism.
+That is a different body.
 
-A normal upload checker can report issues. A chatbot can suggest alt text. Neither gives the user’s existing browser agent a constrained editing body inside the currently open design. In SECOND SURFACE, the person keeps working on pixels while their agent constructs real semantic nodes in the same session. Every agent action changes the live page, the keyboard path, and the exported HTML.
+The human can understand context and decide what counts. The agent can hold forty source lines from ten files at once, normalize dates and signs, compare references, test arithmetic, and maintain exact source links while the page changes.
 
-Remove the registered tools from the challenge build and the agent cannot create a region, assign a heading, group a list, attach a description, or wire the reading path. The visible design remains a flat surface. The product’s core transformation is gone.
+A normal document viewer gives the person one file at a time. A generic chat upload returns prose somewhere else. BOTTOM LINE gives the user’s existing browser agent constrained cross-file hands inside the live evidence table. The extracted lines, links, arithmetic, human decisions, and source clips remain one state.
 
-Remove WebMCP from the world and the product still deserves to exist. The same semantic model can be driven by a native model adapter or by a human accessibility specialist. The job, editor, previews, export, customers, and finished artifact survive.
+Remove the registered tools from the challenge build and the agent cannot create a line item, connect two appearances of the same money, apply a credit relation, expose a mismatch, or compose the pack. The table remains a pile of local files.
 
-## The ten-second wow
+Remove WebMCP from the world and the product still deserves to exist. The same evidence model can be operated by a native model adapter or a human bookkeeper. The reconciliation job, visual table, direct controls, source links, export, and customers remain.
 
-No score screen. No chat. No checklist.
+## The ten-second shot
 
-1. **0–2 seconds:** A dense fictional exhibition poster fills the browser: title, date, map, schedule, illustration, and three links. It is one flat visual.
-2. **2–5 seconds:** The agent calls `trace_regions`. The poster lifts apart into translucent planes. Text blocks, images, lists, and actions rise from their exact pixel locations as real semantic regions.
-3. **5–7 seconds:** The agent calls `set_reading_path`. A bright thread races through the layers, catches a skipped date, loops the schedule in correct order, and terminates on the three actions.
-4. **7–9 seconds:** The layers collapse back into the untouched design. The human presses Tab; focus travels through the actual poster in the same order the thread just showed.
-5. **9–10 seconds:** The page reflows into a clean large-text reading view. **ONE DESIGN. TWO SURFACES.**
+No chatbot. No upload progress montage. No dashboard.
 
-The x-ray is not decorative. Every floating plane is a real node in the semantic tree. Every segment of the thread is the exported reading order. The cinematic image is the work becoming visible.
+1. **0–2 seconds:** Five fictional files fall onto one table as overlapping paper: invoice, statement, receipt, credit email, refund screenshot.
+2. **2–5 seconds:** The agent calls `create_line_items`. Amounts, dates, and references lift from their exact page locations as narrow paper strips. Source threads remain attached.
+3. **5–7 seconds:** The agent calls `link_evidence`. An invoice total snaps to its card charge. A payment receipt folds beneath it. A credit ribbon crosses the group and the open amount visibly shrinks. A repeated fee stacks as a possible duplicate instead of adding twice.
+4. **7–9 seconds:** The documents recede. The linked strips fold into one clean decision sheet: **COUNT NOW**, **SETTLED**, **ASK**, **DO NOT COUNT**.
+5. **9–10 seconds:** The human drags one uncertain fee from COUNT NOW to ASK. The bottom line changes and its source clip follows. **THE MESS BECOMES THE DECISION.**
+
+Every strip is a real extracted line. Every snap is a stored evidence relation. Every number on the final sheet is deterministic decimal arithmetic over the human’s current lanes.
 
 ## The core loop
 
-### 1. Import one visual
+### 1. Drop one money mess
 
-The user drops a single SVG, PNG, or JPEG onto the page. The file stays in the browser. The app creates a stable canvas revision and extracts candidate text and geometry where available.
+The human adds 3–10 local files:
 
-The launch product is intentionally one page. It does not pretend to remediate a website, application, book, or document archive.
+- text or scanned PDF;
+- PNG or JPEG screenshot;
+- pasted email or message text.
 
-### 2. Inspect both surfaces
+There is no inbox connection, bank connection, cloud drive, account, or credential prompt. Files are parsed locally into source blocks with stable page coordinates and immutable source IDs.
 
-The human sees the original design at full fidelity.
+### 2. Put the sources on one table
 
-The agent calls `inspect_surface` and receives stable candidate IDs, extracted text spans, normalized bounds, existing links, and unresolved visual regions. It does not receive a prewritten accessibility answer.
+The page renders the original documents as movable paper, not file cards in a dashboard.
 
-### 3. Build the semantic twin
+The agent calls `read_source_blocks` to inspect selected text and OCR blocks. The human can open, rotate, zoom, or temporarily remove a source. Removing a source invalidates every derived line that depended on it.
 
-The agent traces meaningful regions, assigns constrained semantic roles, groups related regions, and builds a reading path. Each operation appears immediately in the x-ray above the same design.
+### 3. Lift money lines
 
-The agent can work in batches, but every node remains individually addressable and correctable.
+The agent creates normalized line items containing:
 
-### 4. Add meaning without inventing it
+- source text;
+- amount and currency;
+- charge, payment, credit, refund, fee, tax, subtotal, or total direction;
+- displayed date and normalized date;
+- reference fragments;
+- source document, page, and bounds;
+- extraction confidence;
+- explicit uncertainty.
 
-Visible text is bound to its source region. Images and diagrams receive bounded descriptions tied to visible evidence IDs. Unclear content is marked **NEEDS HUMAN MEANING**, not guessed.
+Each line rises from the exact source location and remains tethered to it. Clicking the strip focuses the original evidence instantly.
 
-The human edits wording and intent directly on the region. This is editing an artifact, not approving a queue of agent requests.
+### 4. Link the same money across files
 
-### 5. Test the result as users encounter it
+The agent proposes bounded relations:
 
-The same page switches instantly among four real views:
+- **same obligation;**
+- **payment of;**
+- **credit against;**
+- **refund of;**
+- **adjustment to;**
+- **possible duplicate;**
+- **reference only;**
+- **conflicts with.**
 
-- **Visual:** the original design.
-- **X-ray:** semantic regions, hierarchy, labels, and reading path.
-- **Keyboard:** focus order and actionable targets.
-- **Reflow:** the structured document at narrow width and high zoom.
+Amount equality alone is never enough to create a strong relation. The page displays which date, reference, label, and arithmetic facts support each link.
 
-A linear screen-reader transcript exposes exactly what the exported semantic tree contains. Missing, duplicated, circular, or unreachable regions remain visibly unresolved.
+### 5. Test the arithmetic
 
-### 6. Export one finished object
+The page—not the model—computes every equation with exact decimal arithmetic.
 
-The human clicks **EXPORT ACCESSIBLE PAGE**.
+For each group it shows:
 
-The download is a self-contained HTML artifact containing:
+`charges + fees + tax - payments - credits - refunds = unexplained remainder`
 
-- the original visual layer, hidden from assistive technology;
-- a semantic HTML tree with headings, paragraphs, lists, images, descriptions, and links;
-- visible keyboard focus mapped to the original regions;
-- a reflow reading view;
-- embedded source assets;
-- a machine-readable remediation manifest.
+Partial payments and partial credits remain visible. A mismatch never disappears into prose.
 
-Export is a human control. The model cannot publish or certify the result.
+### 6. The human makes the decision
+
+The human drags each linked group into one of four lanes:
+
+- **COUNT NOW:** include in the amount the human plans to act on;
+- **SETTLED:** evidence shows the amount has already been paid, credited, refunded, or otherwise handled;
+- **ASK:** the evidence conflicts or remains incomplete;
+- **DO NOT COUNT:** duplicate, reference-only, or intentionally excluded by the human.
+
+The agent cannot assign these final lanes.
+
+This is not an approval queue. There are no agent requests waiting for permission. The human edits the decision object directly, as they would cross out a line on paper.
+
+### 7. Export the decision pack
+
+The human clicks **EXPORT PACK**.
+
+The export contains:
+
+- one-page bottom line;
+- the four human-owned lanes;
+- exact arithmetic for every linked group;
+- open questions generated from unresolved evidence, not invented advice;
+- source thumbnails and quoted clips;
+- page and coordinate references;
+- an explicit record of human exclusions;
+- a source appendix.
+
+The model cannot export, send, sign, submit, dispute, or pay.
 
 ## The visual object
 
-The product is an operating table, not a dashboard.
+The page is an overhead evidence table that resolves into one sheet.
 
-The imported design fills the screen edge to edge. A single vertical **surface control** moves between Visual, X-ray, Keyboard, and Reflow. There is no agent avatar, chat pane, activity feed, issue table, card grid, compliance score, or green confetti.
+There is no sidebar navigation, KPI grid, category chart, transaction feed, agent avatar, chat pane, confidence dashboard, or banking chrome.
 
-The X-ray has one visual grammar:
+The visual grammar is physical and exact:
 
-- **Gold planes:** headings and text.
-- **Cobalt planes:** meaningful images and diagrams.
-- **Green planes:** lists and grouped relationships.
-- **White frames:** links and actions.
-- **A single bright thread:** reading order.
-- **Red open edges:** unresolved meaning or broken structure.
+- **Source documents** remain full paper sheets.
+- **Extracted lines** are narrow strips lifted from their original positions.
+- **Source tethers** are hairline threads back to exact page coordinates.
+- **Strong matches** close like paper clasps.
+- **Weak matches** remain separated by a dotted thread.
+- **Payments and credits** cross the related charge rather than disappearing it.
+- **Conflicts** pull two strips apart and expose the differing fields between them.
+- **Human lane moves** fold the whole linked group into the decision sheet.
 
-Moving the surface control does not navigate away. The original and semantic twin occupy the same coordinates and remain visibly coupled.
+At any moment the user can pull the final sheet upward and the source papers beneath it dim without vanishing. Pulling any line downward reopens its source evidence.
 
-When the agent changes a role, the region physically changes depth and color. When it groups schedule items, the planes pull into one bracket. When it rewires reading order, the thread unthreads and stitches itself again. When the human corrects a region, the semantic tree and all previews update in the same frame.
+The transition from pile to pack is cinematic because it is literal: messy paper is physically reduced to the exact lines driving the decision.
 
-The result should look like the hidden architecture of the poster has risen through the glass.
+## The six named tools
 
-## The seven named tools
+The page registers six narrow tools over a versioned local evidence model. Every input references immutable source IDs or derived line IDs. Every mutation returns a revision and is idempotent.
 
-The launch page registers seven narrow tools. They mutate a versioned semantic document, never the source pixels. All IDs come from the live session. All writes are schema-constrained, server-validated, and idempotent.
+### `read_source_blocks`
 
-### `inspect_surface`
+`read_source_blocks({ revision, fileIds, pageRanges })`
 
-`inspect_surface({ revision, scope })`
+Returns bounded text or OCR blocks with file, page, normalized coordinates, and extraction confidence. It cannot request credentials, fetch external files, or inspect a source the human removed.
 
-Returns canvas dimensions, candidate region IDs, extracted text, normalized bounds, existing link targets, and unresolved areas. It does not infer roles or descriptions.
+### `create_line_items`
 
-### `trace_regions`
+`create_line_items({ revision, items[] })`
 
-`trace_regions({ revision, regions[] })`
+Creates normalized money lines from source block IDs. Amount, currency, direction, date, label, and reference must remain tied to quoted source evidence. Unsupported fields stay null.
 
-Creates one or more semantic regions from candidate IDs or normalized bounds. Regions snap to detected geometry and appear immediately in the X-ray. The tool cannot alter, crop, or regenerate the source.
+### `link_evidence`
 
-### `assign_semantics`
+`link_evidence({ revision, lineItemIds, relation, supportingSourceIds[] })`
 
-`assign_semantics({ revision, regionId, role, level, sourceTextIds[] })`
+Creates one enumerated relation between existing lines. The tool records the exact evidence behind the link and cannot alter amounts or source text.
 
-Assigns an enumerated HTML role and optional heading level. Text must come from source text IDs or remain explicitly human-authored. Invalid hierarchy stays unresolved.
+### `test_reconciliation`
 
-### `group_regions`
+`test_reconciliation({ revision, groupId })`
 
-`group_regions({ revision, parentRole, childRegionIds[], relationship })`
+Runs deterministic decimal arithmetic over one linked group and returns charges, fees, tax, payments, credits, refunds, and unexplained remainder. The model cannot supply the answer.
 
-Creates lists, figures, captions, sections, and other bounded relationships. It cannot group overlapping or contradictory nodes without returning a visible conflict.
+### `mark_uncertainty`
 
-### `set_reading_path`
+`mark_uncertainty({ revision, lineItemId, reason, sourceIds[] })`
 
-`set_reading_path({ revision, orderedRegionIds[] })`
+Marks unreadable text, conflicting dates, weak identity, missing references, or unexplained differences. Uncertainty becomes a visible open edge on the strip.
 
-Sets the linear reading and keyboard sequence. It rejects missing actionable regions, duplicates, cycles, and stale revisions.
+### `compose_pack`
 
-### `describe_visual`
+`compose_pack({ revision })`
 
-`describe_visual({ revision, regionId, description, evidenceRegionIds[] })`
+Folds the current evidence graph into the one-page pack using the lanes already assigned by the human. It may phrase source-linked open questions. It cannot move a group between lanes or export the result.
 
-Adds a bounded short or long description to a meaningful visual. Every factual phrase must point to visible evidence regions. Unverifiable details are rejected or marked unresolved.
-
-### `run_access_preview`
-
-`run_access_preview({ revision, mode })`
-
-Activates X-ray, Keyboard, Reflow, or linear transcript mode on the same live page and returns deterministic structural failures. It does not issue a compliance grade.
-
-There is no `fix_all`, `make_accessible`, `generate_page`, `publish`, `certify`, `change_design`, or arbitrary DOM tool.
+There is no `pay`, `send`, `sign`, `submit`, `email`, `login`, `connect_bank`, `decide_due`, `mark_fraud`, `delete_source`, or free-form mutation tool.
 
 ## What the model may not do
 
-The model is a semantic builder. It is not a designer, copywriter, auditor of record, or publisher.
+The model is a cross-file matcher. It is not a payer, signer, accountant, lawyer, clinician, claims adjuster, or decision-maker.
 
 It may not:
 
-- alter source pixels, colors, typography, layout, wording, dates, or links;
-- invent text that is not visible in the source or explicitly written by the human;
-- infer names, identities, intent, data values, or relationships that the artifact does not show;
-- mark a visual decorative merely to remove an unresolved warning;
-- omit inconvenient regions from the reading path;
-- create arbitrary HTML, ARIA attributes, JavaScript, or CSS;
-- hide structural conflicts or convert uncertainty into a pass;
-- claim legal compliance or accessibility certification;
-- export, upload, share, or publish the artifact;
-- overwrite a human correction with a stale revision.
+- access a bank, card, inbox, portal, cloud drive, or external account;
+- request, store, or use credentials;
+- send a message, submit a form, open a dispute, schedule a payment, or move money;
+- sign or act as the user;
+- declare a charge valid, fraudulent, deductible, reimbursable, legally owed, or medically appropriate;
+- assign COUNT NOW, SETTLED, ASK, or DO NOT COUNT;
+- change a source amount, date, label, reference, or quoted line;
+- merge two amounts solely because the numbers match;
+- silently resolve partial payments, currency differences, tax differences, or conflicting dates;
+- invent a missing receipt, credit, payment, explanation, or obligation;
+- hide low-confidence OCR or unsupported extraction;
+- export or share the pack.
 
-When the model does not know what a region means, the correct output is a red open edge labeled **NEEDS HUMAN MEANING**.
+The correct model behavior is often to leave two strips apart and mark the gap.
 
-Human sovereignty is concrete: the original design never changes, factual descriptions remain editable, direct edits outrank agent revisions, and only the human exports.
+Human sovereignty is structural: only the person chooses the final lanes, only the person edits source interpretation, and only the person exports.
+
+## Product boundary
+
+BOTTOM LINE is not:
+
+- a budgeting app;
+- a transaction categorizer;
+- an expense tracker;
+- bookkeeping software;
+- a tax tool;
+- a medical-bill negotiator;
+- a claims service;
+- a debt or credit product;
+- a bank connection;
+- a bill-pay service;
+- an inbox agent;
+- a PDF summarizer;
+- a chat interface over documents.
+
+It performs one job: reconcile a small local packet of money evidence into a source-linked decision sheet.
 
 ## Why this beats 2,000 form-fillers
 
-Most entries will let an agent complete the same visible controls a human already has.
+Most entries will let an agent type into controls the human can already see.
 
-SECOND SURFACE gives the agent a different body.
+BOTTOM LINE gives the agent a body the human does not have: exact, simultaneous cross-file memory with source-preserving hands.
 
-The human works on appearance. The agent works on semantics. Those two surfaces occupy the same page, update each other live, and culminate in an artifact neither surface can produce alone.
+The human does not watch fields fill. They watch the same money reveal itself across unrelated documents, connect, cancel, conflict, and reduce.
 
-The agent does not fill a form about accessibility. It constructs the accessibility tree.
-
-The demo does not celebrate a tool call. It reveals an invisible page rising out of a visible one, then proves that the keyboard and reading views are real.
+The output is not “the AI thinks you owe this.” It is “these are the exact lines you chose to count, these lines show payment or credit, this difference remains unexplained, and every conclusion opens back to its source.”
 
 The judge’s retelling is:
 
-> “The AI built the hidden screen-reader version directly on top of the poster, and you could watch the reading path stitch itself through the design.”
+> “The AI pulled every money line out of five local files on the same page, snapped the invoice, payment, and refund together, and the person turned the mess into one auditable amount.”
 
-That is useful, visual, technically legible, and impossible to confuse with an approval desk.
+That is the product and the WebMCP explanation in one sentence.
 
 ## The seven-day ship
 
-Ship one complete converter for one-page visual artifacts.
+Ship one local packet-to-pack converter. Nothing else.
 
 ### Scope lock
 
-- Input: one SVG, PNG, or JPEG.
-- Output: one self-contained accessible HTML file and remediation manifest.
-- One canvas with direct region correction.
-- Four real views: Visual, X-ray, Keyboard, and Reflow.
-- Seven registered tools.
-- Semantic roles limited to document, section, heading, paragraph, list, list item, figure, caption, image, link, and decorative.
-- One bounded short description and one bounded long description per meaningful visual.
-- Deterministic validation for missing regions, invalid heading hierarchy, broken groups, duplicated order, unreachable actions, missing labels, and stale revisions.
-- Local file handling with no account, cloud library, billing, team workflow, or publication system.
-- One polished fictional demo artifact plus support for a stranger’s own one-pager.
+- Input: 3–10 local PDFs, PNGs, JPEGs, or pasted text sources.
+- Maximum: 30 source pages in one packet.
+- One currency per packet.
+- Local PDF text extraction and local OCR with visible confidence.
+- Immutable source blocks with page coordinates.
+- Normalized charges, payments, credits, refunds, fees, tax, subtotals, and totals.
+- Eight enumerated evidence relations.
+- Four human-owned decision lanes.
+- Exact decimal reconciliation.
+- Six registered tools.
+- One printable decision sheet plus source appendix.
+- Undo to any human or agent revision.
+- One fictional demo packet covering invoice, card charge, payment, credit, partial refund, duplicate, and mismatch.
+- No account, backend file storage, credentials, integration, outbound action, or payment.
 
 ### Explicitly out
 
-- PDF, slide deck, multipage document, video, and live-site crawling.
-- Dynamic applications, forms, authentication, and arbitrary JavaScript.
-- Automated certification or a universal compliance score.
-- Multilingual OCR promises.
-- Generated redesigns.
-- Collaboration, comments, assignment, approval, and ticketing.
-- A general accessibility platform.
+- Bank, card, email, cloud-drive, landlord, insurer, school, government, or healthcare integrations.
+- Password-protected files that require credential handling.
+- Automatic currency conversion.
+- Tax, legal, insurance, benefits, or medical-code interpretation.
+- Recurring budgets, categories, trends, alerts, and dashboards.
+- General-purpose document Q&A.
+- Multi-user workflow, comments, approval, and assignment.
+- Form filling.
 
 ### Build order
 
-1. Freeze the semantic document schema, region model, revision rules, export contract, and deterministic failures.
-2. Build import, rendering, direct region editing, and the self-contained HTML exporter without a model.
-3. Build the actual keyboard, reflow, and linear transcript views against the exported semantic tree.
-4. Build the X-ray from those same nodes so the cinematic layer can never diverge from the artifact.
-5. Register the seven tools and bind each mutation to visible geometry, revision handling, and undo.
-6. Add raster candidate extraction and snapping; keep raw normalized bounds as the correction path.
-7. Test with structurally different one-pagers, keyboard-only navigation, high zoom, and the actual browser agent.
-8. Cut every feature that does not improve the imported artifact, the exported artifact, or the ten-second semantic-rise shot.
-9. Host it, publish the repository, and open the video on the transformation rather than an explanation.
+1. Freeze the source-block, line-item, evidence-relation, decision-lane, revision, and export schemas.
+2. Build deterministic decimal reconciliation and test partial payments, credits, refunds, duplicates, and mismatches before adding a model.
+3. Build local PDF, image, OCR, and pasted-text ingestion with immutable source coordinates.
+4. Build the paper table, line lifting, source focus, direct linking, lane movement, and undo without a model.
+5. Register the six tools and bind every mutation to visible source evidence and revision checks.
+6. Build the one-page pack and printable source appendix from the same evidence graph shown on the table.
+7. Test with structurally different fictional packets and the actual browser agent; preserve every unresolved edge.
+8. Spend the visual budget on one hero transformation: paper pile to linked lines to decision sheet.
+9. Host it, publish the repository, and open the sub-three-minute video on the ten-second reduction.
 
 ### Definition of complete
 
-A stranger can import a one-page design, let their browser agent construct its semantic twin, inspect and correct the result, navigate it by keyboard, read its linear representation, reflow it, export it, and open the exported file without the maker present.
+A stranger can open the page, drop their local packet, let their browser agent extract and match source-linked money lines, correct any line or link, place every group into a decision lane, inspect the arithmetic, reopen every source, and export a clean pack without the maker present.
 
-The export contains real structured HTML. Every X-ray node corresponds to that HTML. Every unresolved issue remains visible. No part of the core path says “coming soon.”
+No source is uploaded to a BOTTOM LINE backend. The user sees exactly which source blocks their chosen agent receives. No credential is requested. No amount moves. No unresolved difference disappears. No core control says “coming soon.”
 
 ## Risks and hard answers
 
-### “This is just AI alt text”
+### Extraction errors could change a money decision
 
-Alt text is one field. SECOND SURFACE builds regions, hierarchy, groups, relationships, descriptions, actions, reading order, focus behavior, and reflow. Never pitch the description tool first.
+Every amount remains attached to quoted source text and exact page coordinates. OCR confidence is visible. Arithmetic uses parsed decimal values only after the line exists on the table. The human can correct a line directly, and the correction is recorded.
 
-### The model will misread geometry
+### Matching the same amount could create false certainty
 
-`inspect_surface` returns candidate IDs and extracted bounds. `trace_regions` snaps to those candidates. Raw coordinates remain bounded and visible. The human can drag any edge directly. Geometry is never accepted invisibly.
+Amount equality is weak evidence. Strong links require additional support such as reference fragment, label, date proximity, document role, or arithmetic fit. Weak links stay dotted. The model cannot assign the final lane.
 
-### The model will invent meaning
+### The product could drift into financial advice
 
-Descriptions require evidence-region IDs. Source text is immutable. Unsupported details remain unresolved. The product rewards an honest red edge over fluent fiction.
+Use evidence language only: charge, payment, credit, refund, duplicate candidate, conflict, unexplained remainder, human-included amount. Never say should pay, legitimate, fraudulent, fair, covered, deductible, or legally due.
 
-### A beautiful X-ray could become accessibility theater
+### Local files are still visible to the chosen agent
 
-The X-ray is rendered from the exact semantic nodes used by Keyboard, Reflow, transcript, and export. It has no separate animation model. If a plane looks correct but the exported HTML is wrong, that is a product failure.
+Say this plainly before the session. Files are not uploaded to a BOTTOM LINE backend, but source blocks selected through tools are sent to the user’s browser agent for processing. The person chooses the agent and the packet. No content is retained by the product.
 
-### The export could imply certification
+### Scanned and hostile PDFs will fail
 
-Never issue a compliance badge or legal claim. Export a structured artifact plus an explicit unresolved manifest. The product performs remediation work and deterministic checks; it does not replace user testing or an accessibility specialist.
+Support bounded PDF and image inputs, show extraction failures at the page level, and let the human remove a source or paste missing text. Never fabricate a readable line from a failed page.
 
-### Raster input is unreliable
+### One currency and thirty pages may feel narrow
 
-The first-class path is clean SVG. Raster support uses candidate extraction, visible confidence, snapping, and direct correction. No OCR result silently becomes source truth.
+That boundary makes the first product trustworthy. A normal adult packet fits; corporate accounting does not. The product refuses out-of-scope packets instead of pretending to be bookkeeping software.
 
-### Private files could leak
+### The cinematic table could become decoration
 
-Source assets remain local to the page and are embedded into the export locally. The product states clearly that the user’s chosen browser agent can inspect the live canvas during the session. There is no background upload, corpus, or account history.
+Every lifted strip is a real line item. Every tether opens a real source coordinate. Every clasp is a stored relation. Every fold changes the deterministic pack. No animation has a second, fake data model.
 
-### WebMCP support is early
+### The output could still be “AI summarized my bills”
 
-Capability detection is the front door. Unsupported browsers receive the same direct semantic editor with no fake agent mode. The semantic schema and editor remain valuable with a native model adapter or a human operator.
+Never lead with prose. Lead with linked line items, exact arithmetic, human lanes, and source clips. The only generated prose is a bounded open question grounded in unresolved evidence.
 
 ### A normal product could embed its own model
 
-Correct. That is why SECOND SURFACE survives the challenge. WebMCP is still load-bearing in this build because it turns the user’s existing agent into the semantic operator without adding an in-product chatbot. The product is the two-surface editor and the exported page, not the transport.
+Correct. That is why the product survives the hackathon. WebMCP is load-bearing in this build because it turns the user’s existing browser agent into the cross-file operator without adding an in-product chatbot. The protocol can change. The weekly reconciliation job cannot.
 
-### Seven days could produce a broad, untrusted accessibility suite
+### The name could imply the product decides what is owed
 
-Do not build a suite. Build one excellent transformation: one visual page becomes one structured web page, visibly and verifiably.
+The UI never labels an amount “owed by AI.” It labels the total **HUMAN COUNTED NOW** and preserves the person’s lane decisions. BOTTOM LINE names the artifact, not an automated judgment.
 
 ## God-tier bar
 
 **Pass.**
 
-With every OpenAI mark removed, the launch line is:
+With every OpenAI mark removed:
 
-> **Give every visual page a surface people can hear, tab through, and reflow.**
+> **Drop the papers. See the same money connect. Leave with one decision you can prove.**
 
-The hero image is not an agent. It is a flat poster lifting into its hidden structure.
+The product starts with files already in Downloads and ends with a pack the person can use.
 
-People come because they need the exported page next week. They return because there is always another visual artifact that should not remain a picture to everyone else.
+No game. No poster. No dashboard. No chat. No payment.
 
-Build SECOND SURFACE. Nothing else gets the week.
+Build BOTTOM LINE. Nothing else gets the week.
