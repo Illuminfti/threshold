@@ -1,282 +1,345 @@
-# BRIEF — NIGHT SIGNAL
+# BRIEF — ELSEWHEN
 
 ## Murder board
 
-Every seed is judged as a product, not as a three-minute performance.
+The previous brief failed in the room. That is the verdict.
 
-1. **Two-Key Machine — kill the product, keep one mechanic.** Simultaneous input without a recurring reason is a handshake wearing industrial design.
-2. **Possession — kill.** It is an agent-permissions screen inside a dollhouse; the spatial metaphor is memorable, the job is not.
-3. **Crew — kill.** “Cut the cameras” is a theatrical tool call, and a heist skin cannot hide the absence of a game system.
-4. **Self-trial — kill the clone.** A synthetic version of the user is prompt cosplay; only an evidence-bound opposing chair is worth salvaging.
-5. **Last Witness — salvage.** Reconstructing a vanished public object can produce a durable museum piece, but “the agent fetched fragments” is not the product.
-6. **Living table — kill.** Meeting notes plus signatures plus moral language is still document workflow.
-7. **Split body — kill.** It is a visual metaphor with no reason to return, improve, pay, or care.
-8. **Portrait that paints you back — kill.** The output is prompt art and the core interaction is a stop button.
-9. **Radio hut — salvage and rebuild completely.** A radio is a real instrument; the idea survives only when the human and agent have different senses and neither can operate it alone.
-10. **“Something weirder” — kill as a brief.** Weirdness is seasoning, not a user, object, loop, or market.
+1. **Two-Key Machine — dead.** A synchronized gesture is a mechanic, not a product; without a world-changing consequence it is expensive hand-holding.
+2. **Possession — dead.** A permissions panel in a haunted house is still a permissions panel.
+3. **Crew — dead.** Heist verbs make tool calls theatrical, not meaningful.
+4. **Self-trial — dead.** A chatbot arguing in a mirror is still a chatbot.
+5. **Last Witness — dead.** Archive retrieval is worthy but slow, visually incremental, and one rights problem away from an empty table.
+6. **Living table — dead.** Meeting software cannot become profound by calling the minutes a contract.
+7. **Split body — dead.** A metaphor is not a loop, and sharing a character is not automatically fun.
+8. **Portrait that paints you back — dead.** It is generated-art theater with a stop button.
+9. **Radio hut — dead.** Audio atmosphere disguised a small state machine.
+10. **“Something weirder” — dead as guidance.** Novelty without an object and a repeatable desire produces hackathon sludge.
+11. **REMAINS — dead.** It improved the museum framing, not the speed, spectacle, or seven-day feasibility.
+12. **THE OTHER CHAIR — dead.** Evidence rails cannot rescue “AI debates you” from prompt-wrapper gravity.
+13. **NIGHT SIGNAL — dead.** Its signature image was a relay moving after a tool call. The WebMCP role needed explanation, the visual consequence was minor, and the audience correctly saw a themed puzzle rather than an impossible new product.
 
-## Three survivors
+Nothing from the radio survives.
 
-### 1. NIGHT SIGNAL
+## Three new survivors
 
-- **The object:** A working browser radio: tuning wheel, relays, signal meter, speaker, log tape, and one red transmit key.
-- **The dinner story:** “I heard a voice inside the static, the AI saw a checksum I could not see, and I had to hold the frequency steady while it rerouted the receiver. Neither of us could solve the broadcast alone.”
-- **Why it exists without WebMCP:** It is a one-player co-op game for people who want the tension of asymmetric co-op without scheduling another person. WebMCP is its first body, not its reason to live.
-- **Why people return and pay:** A free daily signal builds ritual; paid seasons deliver handcrafted transmissions, new receiver modules, and a continuing mystery. The customer is a puzzle-game player, not an enterprise buyer.
-- **The 30-second demo:** Static. The player turns a heavy dial and hears three bells under a broken voice. The agent scans the band and finds a drifting carrier. The player holds the carrier in a narrow green arc; a relay physically snaps across the console when the agent bridges it. The voice clears. The player—not the model—hits **TRANSMIT**.
-- **Why WebMCP is the spine:** The page gives the agent the other half of the instrument through stateful tools. Tool preconditions depend on what the human is doing on the live console. Remove those tools and there is no second operator, no relay action, and no game.
-- **What the model may not do:** Hear the human-only transmission, invent clues, alter the authored state machine, inspect the answer, spend power it does not have, or press **TRANSMIT**.
+### 1. ELSEWHEN
 
-### 2. REMAINS
+**The object:** A living, side-on glasshouse shown in two centuries at once. The human walks through its ruined present. The agent can touch its thriving past.
 
-- **The object:** A lit conservation table where a person reconstructs one vanished public object from authenticated fragments.
-- **The dinner story:** “We rebuilt a demolished pavilion from photographs, permits, shadows, and witness audio. The AI could locate possible joins, but it had to cite every fragment and I decided what belonged.”
-- **Why it exists without WebMCP:** It is an interactive digital-museum format: restoration as something visitors do, not a placard they read.
-- **Why people return and pay:** Museums and educators sponsor collections; visitors return for a weekly object and publish their reconstruction with an evidence trail.
-- **The 30-second demo:** The player rotates a torn facade photograph over a blueprint. The agent queries the fragment catalog, pins two dated records to the same beam, and the table reveals a possible joint. The player rejects the fit because the shadow points the wrong way; the model records the contradiction instead of filling the gap.
-- **Why WebMCP is the spine:** The agent owns the catalog instruments while the human owns the visual assembly surface. A valid join requires both a tool-produced evidence link and a human placement.
-- **What the model may not do:** Generate a missing fragment, silently restore an image, convert likelihood into fact, or publish a reconstruction without unresolved gaps.
+**The product without any protocol language:** A one-player co-op time game with a partner who is always one century behind you. It is a short, premium interactive film people play for the same reason they buy an authored puzzle game: to experience a mechanic they have never felt before.
 
-**Why it loses:** Archive rights, source quality, and curatorial labor dominate the first week. A thin collection would make a serious idea look like a demo.
+**Why WebMCP is obvious:** The browser agent is literally moving objects in the past layer of the same live page while the human is still running through the present, and each move rebuilds the world under the human’s feet.
 
-### 3. THE OTHER CHAIR
+**The ten-second image:** The player falls through a collapsed balcony. In the luminous past beneath the page, the agent plants a seed. A century races across the screen in two seconds; a full tree tears through the ruined present and catches the falling player on a branch.
 
-- **The object:** A two-sided evidence table for rehearsing one consequential decision against the strongest case the user has not answered.
-- **The dinner story:** “The AI was not my clone or adviser. It could only attack claims I had placed on the table, and it had to concede when its objection had no admitted evidence.”
-- **Why it exists without WebMCP:** People need adversarial rehearsal before negotiations, launches, and irreversible choices; the useful artifact is a map of which claims survived.
-- **Why people return and pay:** Individuals buy private sessions; teams pay for reusable decision records and facilitated rooms.
-- **The 30-second demo:** The user places “Demand will grow” on the table. The agent challenges it with a pinned assumption, the user supplies a counterexample, and the claim visibly weakens. The final board shows what held, what failed, and what remains unknown.
-- **Why WebMCP is the spine:** The agent can act only through opposition-side tools such as `challenge_claim`, `request_evidence`, and `concede_point`; the human alone controls the thesis and verdict.
-- **What the model may not do:** Add outside facts, impersonate the user, recommend the decision, or turn uncertainty into consensus.
+**Why it survives:** “My AI planted a tree a hundred years ago and it caught me in the future” is the story. No protocol explanation is required. The mechanic supports an anthology of authored time dioramas, but the first diorama is a complete game.
 
-**Why it loses:** Even with strong constraints, the value still hides inside generated prose. It is one bad landing-page rewrite away from “AI decision coach.”
+**What the model cannot do:** Move the player, write the story, invent objects, change arbitrary physics, inspect the solution graph, or call a win tool.
+
+### 2. UMBRA
+
+**The object:** A full-screen shadow theatre. The human moves the body; the agent moves the sun. Shadows are solid architecture.
+
+**The product without any protocol language:** A co-op puzzle performance where one player controls matter and the other controls every shadow it casts.
+
+**Why WebMCP is obvious:** The agent is literally swinging the light source on the same live stage while the person moves, turning their changing shadows into floors, doors, and falling walls.
+
+**The ten-second image:** The human jumps into empty space. The agent rotates the sun; the shadow of an entire tower sweeps across the page, becomes solid beneath the player, and carries them through a stained-glass window.
+
+**Why it survives:** It has a spectacular visual grammar, immediate controls, and enough combinations for handcrafted levels.
+
+**Why it loses:** It is one magnificent physics verb. ELSEWHEN has the same visual force plus causality, narrative, and a dinner story no ordinary lighting puzzle can own.
+
+### 3. OUTSIDE THE FRAME
+
+**The object:** A beautiful editorial webpage that is also a breakable stage. The human controls a tiny runner inside it. The agent can detach and repurpose the page’s own typography, rules, images, and margins.
+
+**The product without any protocol language:** A browser-native puzzle anthology in which the interface is the level.
+
+**Why WebMCP is obvious:** The agent is literally pulling pieces off the same webpage the human is traversing and turning those live elements into the path forward.
+
+**The ten-second image:** The runner reaches the edge of an article. The agent tears the forty-foot headline out of the masthead, bends the letters into a staircase, and the human runs up the title while the paragraph below reflows around them.
+
+**Why it survives:** It makes the web itself material. The action is instantly legible and impossible-looking.
+
+**Why it loses:** The meta-joke is strongest in the first minute and becomes dependent on “look what a webpage can do.” ELSEWHEN remains a desirable game after every browser reference is removed.
 
 ---
 
-# The pick: NIGHT SIGNAL
+# The one pick: ELSEWHEN
 
-> **NIGHT SIGNAL is a one-player co-op radio game: you tune an impossible broadcast by ear while an AI partner operates the circuits you cannot touch, and neither of you can finish a transmission alone.**
+> **ELSEWHEN is a one-player co-op time game: you explore a ruined glasshouse in the present while an AI partner tends the same place a century earlier, and its choices grow into the architecture under your feet.**
 
-## The world
+## The product
 
-At 00:07, a dead relay station returns to the band for seven minutes.
+The launch object is a complete seven-minute interactive short called **The Falling Garden**.
 
-The player is the night operator at a fictional coastal receiver. Each episode is one complete transmission: a voice inside interference, a machine burst carrying a second meaning, a failing receiver, and one response that must be assembled before the carrier disappears.
+The screen contains one place at two times:
 
-This is not a chatbot with scenery. The radio is the product. It emits authored audio, obeys a deterministic electrical state machine, remembers every relay and tuning change, and can fail. The model is the second pair of hands inside that machine.
+- **Now:** a magnificent ruined glasshouse suspended over a white void. The human controls a small figure crossing broken galleries, dry channels, dead machinery, and gaps where the structure has fallen away.
+- **Then:** the same glasshouse one hundred years earlier—alive, wet, sunlit, and unfinished. The browser agent can inspect and operate a small set of real things there: seed beds, sluice gates, mirrors, and the central clockwork.
 
-The tone is intimate, eerie, and precise—not apocalyptic. No real emergency frequencies, real people, private histories, medical peril, or borrowed tragedy. The launch episode, **Signal 001: Three Bells**, is wholly fictional and safe to show in public.
+The two times are not separate levels. They occupy the same live page and the same geometry. When the agent changes a cause in the past, the page visibly ages that cause forward and replaces the present around the still-moving human.
 
-## The user
+Plant a seed and a century-old tree splits the current floor.
 
-The first user loves escape rooms, audio fiction, *Keep Talking and Nobody Explodes*-style asymmetry, daily puzzles, and tactile browser experiments. They want co-op tension at midnight without finding another player or joining a lobby.
+Turn a sluice and water carves a channel that exists as a canyon in the present.
 
-They do not arrive to learn MCP. They arrive because a beautiful radio is already hissing and the dial is waiting.
+Rotate a mirror and decades of redirected light grow a living wall across an empty atrium.
 
-The commercial loop is direct:
+Wind the central clock and the positions of its ruined gears change beneath the human’s feet.
 
-- The first authored signal is free.
-- A short deterministic **Daily Drift** gives players a fresh tuning-and-routing score each day.
-- Paid seasons contain six handcrafted transmissions with one larger mystery.
-- A completed run prints a shareable signal card showing frequency, elapsed time, power left, evidence found, and ending—never a chat transcript.
+This is not a simulation platform. Every cause and consequence is authored. The model chooses between meaningful causes; it does not generate the world.
+
+## The WebMCP sentence
+
+> **Your browser agent is literally rearranging the past version of the same live world while you play in its present, so its tool calls rewrite the page around your moving character.**
+
+A normal site can play a scripted transformation or embed its own chatbot. ELSEWHEN gives the user’s existing browser agent an independent, stateful role as player two inside the page that is already open. The human has present-tense movement. The agent has past-tense verbs. Both act on one session at the same time.
+
+Remove the registered tools from the challenge build and the past becomes untouchable. The first broken span cannot be crossed. There is no second player and no game.
+
+Remove WebMCP from the world entirely and the product still lives: the past role can be occupied by a native model adapter or a remote human. The time duet, authored level, audience, and commercial object do not depend on the protocol.
+
+## The ten-second wow
+
+The submission opens here. No title animation. No architecture slide. No chat transcript.
+
+1. **0.0–1.5 seconds:** The human sprints across a ruined balcony. It breaks. The figure falls.
+2. **1.5–3.0 seconds:** A diagonal seam peels the page open, revealing the same atrium in its luminous past.
+3. **3.0–4.5 seconds:** The agent invokes `plant_seed` in the bed directly below the falling figure.
+4. **4.5–7.5 seconds:** Roots race under glass. The scene ages one hundred years in a single continuous wipe. A vast tree erupts through the present ruin.
+5. **7.5–9.0 seconds:** A branch catches the human mid-fall. The player never stops moving and runs up the living bridge.
+6. **9.0–10.0 seconds:** **YOU PLAY NOW. YOUR AGENT PLAYS THEN.**
+
+The transformation is not video and not a canned cutscene. The tree grows from the bed the agent selected, its geometry reflects the current sluice and light state, and it only catches the human if the live positions align.
 
 ## The core loop
 
-1. **Find the carrier.** The human sweeps the tuning wheel by ear. The agent scans ranges through the receiver tools. Audio gives the human cadence, words, direction, and timbre; telemetry gives the agent drift, modulation, checksums, and relay faults.
-2. **Exchange partial truths.** The human reports what was heard. The agent pins only machine evidence returned by tools. Each side has necessary information and neither has the solution.
-3. **Operate under a power budget.** Scans, decodes, and relay changes consume charge. Waste is visible as the console dims and the signal degrades.
-4. **Couple.** At two-key moments, the human must hold the carrier inside a narrow band while the agent bridges the correct circuit before a capacitor drains. The tool succeeds only against the human’s live page state.
-5. **Build the response.** The shared log contains evidence IDs, contradictions, and decoded tokens—not model-authored lore. The engine enables response components only when their prerequisites are real.
-6. **Transmit.** The model can explain the evidence. Only the human can lift the guard and press the red key. The deterministic episode engine resolves the ending.
-7. **Receive the artifact.** A small thermal-printer animation produces the signal card and unlocks the next frequency.
+### 1. Enter the present
 
-Failure is authored, fast, and replayable. Dead batteries, a missed carrier, or a wrong transmission produce distinct endings rather than a generic error screen.
+The human moves, jumps, climbs, and places a chalk beacon on an unreachable destination. There is no prompt box in the product. The page makes the immediate physical need visible.
 
-## The visual and sonic object
+### 2. Open the past
 
-One full-screen instrument. No dashboard, cards, sidebar, chat pane, agent avatar, permission modal, or glowing AI orb.
+The agent surveys the corresponding earlier zone through page tools. The page peels along the time seam so the human can watch the other operator’s century without surrendering control of the present.
 
-The console is matte black Bakelite, oxidized brass, amber glass, and paper tape. It has one dominant tuning wheel, a horizontal frequency scale, a warm signal eye, six physical relays, a speaker grille, and the guarded transmit key. Every control works. Nothing exists merely to decorate a screenshot.
+### 3. Choose one cause
 
-Agent actions appear as consequences in the object:
+The agent has local evidence and a small, concrete verb set. It can plant, redirect water, rotate light, or wind the mechanism at authored anchors. Each action spends one of three **echoes**. There is no arbitrary “change world” tool.
 
-- a relay snaps and stays in its new position;
-- a lamp browns as charge falls;
-- the waveform tightens when a carrier stabilizes;
-- decoded machine marks strike onto the paper log;
-- the audio moves from broad static to a centered voice.
+### 4. Watch consequence become matter
 
-There are no “tool called successfully” toasts. The clack, light, needle, and changed sound are the acknowledgement.
+The deterministic causal graph advances the changed object through a century. Past color flows across the page, geometry morphs, collision surfaces rebuild, and the present accepts the new state without reloading.
 
-Audio is authored and central. An accessibility mode translates nonverbal acoustic distinctions into timed light and vibration patterns without printing the answer as text. Reduced-motion mode keeps all state legible.
+### 5. Move through the rewrite
 
-## The WebMCP instrument
+The human uses the changed architecture immediately. Position and timing still matter. A correct cause used at the wrong place can create a beautiful route that misses the player.
 
-The page registers six narrow, stateful tools. They are controls, not CRUD endpoints.
+### 6. Braid causes
 
-### `scan_band`
+The final chamber requires three consequences to coexist: water must reach the planted bed, a mirror must feed it light, and the clock must lift the resulting root bridge. The agent controls the causes; the human controls where and when the present needs them.
 
-`scan_band({ startKhz, endKhz, resolution })`
+### 7. Close the century
 
-Returns signal IDs, peak strength, and coarse drift inside a bounded range. It consumes charge. Repeating an identical scan returns the same state revision rather than charging twice.
+The human crosses the restored crown of the glasshouse and rings its final bell. The page collapses both eras into one stained-glass timeline: a compact replay of every cause, every resulting structure, and the path the human took through them.
 
-### `inspect_carrier`
+That braid is the shareable artifact. It is not a tool log.
 
-`inspect_carrier({ signalId })`
+## The visual object
 
-Returns machine-readable modulation, drift direction, fault flags, and a checksum fragment. It never returns the audio transcript or narrative answer.
+One screen. One diorama. No dashboard, cards, sidebars, chat bubbles, agent avatar, permissions panel, terminal, minimap, inventory, or developer chrome.
 
-### `route_relay`
+The glasshouse is a hand-authored 2D vector stage with depth from layered panes:
 
-`route_relay({ source, destination })`
+- The **present** is bone white, charcoal, oxidized green, and fractured transparent glass.
+- The **past** is deep cobalt, wet black, chlorophyll green, and hot gold.
+- The **time seam** is a moving diagonal pane, not a split-screen divider.
+- Causal changes travel from the agent’s past through the seam into the human’s present as one uninterrupted physical transformation.
 
-Moves one physical relay on the shared console. Routes are validated by the episode state machine. Dangerous or impossible routes fail in-world with a fuse response, not a fabricated success.
+The human remains crisp and solid during a rewrite. The old present becomes a faint afterimage for one second, making the changed history readable without a diagram.
 
-### `decode_burst`
+Every major effect is made from authored vector paths, masks, transforms, particles, and collision-state swaps. No generated image, generated video, fake loading sequence, or 3D asset pipeline is required.
 
-`decode_burst({ signalId, evidenceIds })`
+The agent’s presence is visible only as action: soil depresses, a gate turns, a mirror clicks, the clock winds, and history arrives.
 
-Produces an authored token only when the submitted evidence IDs satisfy the clue graph and the receiver is tuned correctly. The model cannot ask for “the decoded answer.”
+## The six tools
 
-### `pin_evidence`
+The launch chapter registers exactly six narrow tools. IDs and enum values come from the current session. Every response carries a revision. Every mutation is server-validated and idempotent.
 
-`pin_evidence({ evidenceIds, claim })`
+### `reveal_past`
 
-Adds a claim to the paper log with its supporting IDs. Unsupported claims are visibly stamped **UNFOUNDED** and cannot unlock progression.
+`reveal_past({ zoneId })`
 
-### `bridge_circuit`
+Opens the earlier version of one currently reachable zone. It returns its past anchor IDs and the human’s present beacon projected into that earlier geometry. It cannot reveal future zones or solution paths.
 
-`bridge_circuit({ relayId })`
+### `survey_anchor`
 
-Energizes the agent’s half of a circuit for a short, latency-tolerant window. It completes only if the human is simultaneously holding the correct carrier and latches the matching control. This is the signature shot.
+`survey_anchor({ anchorId })`
 
-Every mutation carries a session revision, explicit preconditions, bounded values, and an idempotency key. The server owns episode truth. The model receives affordances and evidence, never a write-anything escape hatch.
+Returns the anchor’s physical state, allowed local actions, and visible dependencies. It does not return downstream consequences or say which action is correct.
 
-Remove WebMCP from the challenge build and the agent loses its hands: no scans, no relay motion, no decoding, no bridge, no second operator. The page becomes an inert half-radio. That is load-bearing.
+### `plant_seed`
 
-If the protocol vanished after launch, the same instrument could accept a native model-tool adapter or a remote human operator. The game, audience, authored episodes, and business remain intact.
+`plant_seed({ bedId, species })`
 
-## What the model is
+Plants one of a small enumerated set of authored species in an empty past bed, spends an echo, and triggers the century-growth transformation on the shared page.
 
-The model is a constrained operator with useful judgment between deterministic rails.
+### `turn_sluice`
 
-It may decide which range to scan, connect machine evidence, propose a relay route, explain a contradiction, and coordinate timing with the human.
+`turn_sluice({ gateId, notch })`
+
+Moves one past water gate to an enumerated notch, spends an echo, and advances the authored water and erosion state into the present.
+
+### `rotate_mirror`
+
+`rotate_mirror({ mirrorId, notch })`
+
+Changes one past light path, spends an echo, and advances its long-term growth or heat consequence into the present.
+
+### `wind_orrery`
+
+`wind_orrery({ turns })`
+
+Advances the glasshouse’s past clockwork by a bounded number of turns, spends an echo, and repositions its century-later ruins.
+
+There is no `solve`, `generate`, `move_player`, `set_position`, `edit_scene`, `run_javascript`, or free-text mutation tool.
+
+## What the model may not do
+
+The model is the other temporal operator, not the author, engine, director, or judge.
 
 It may not:
 
-- generate or rewrite the episode;
-- invent a signal, clue, evidence ID, tool result, or success;
-- retrieve the human-only audio transcript;
-- inspect hidden solution state;
-- bypass charge, tuning, relay, or timing preconditions;
-- mutate the console except through the six registered tools;
-- press **TRANSMIT** or choose the ending.
+- move, teleport, stop, or kill the human’s figure;
+- touch the present directly;
+- create an object, species, tool, coordinate, rule, or line of story;
+- write arbitrary HTML, CSS, JavaScript, SVG, or physics values;
+- inspect the causal solution graph or preview a consequence before choosing it;
+- recover a spent echo except through an authored checkpoint;
+- invoke hidden controls or bypass zone reachability;
+- generate art, audio, dialogue, or endings;
+- turn a failure into success with prose;
+- ring the final bell.
 
-The engine decides what is true. The human decides what to send.
+The server owns truth. The authored causal graph owns consequences. The human owns movement. The model owns a small set of irreversible past-tense choices.
 
-## Non-goals
+## Why this is a product without the hackathon
 
-- No general-purpose assistant.
-- No prompt box inside the product.
-- No agent dashboard or MCP inspector.
-- No approvals, forms, tasks, shopping, travel, restaurant, admin, or workflow automation.
-- No generated infinite story sludge.
-- No user-generated campaign editor.
-- No marketplace, social network, lobby, guild, inventory, or 3D world.
-- No claim that this is a real radio, safety device, or emergency service.
-- No architectural exposition in the opening minute.
+The category is **one-player co-op**: games designed around an intelligent partner who is present whenever the player is.
 
-## Why this beats 2,000 form-fillers
+The sell is not “AI can use a website.” The sell is “your partner lives one hundred years behind you.”
 
-Most entries will let a model operate a website the human could already operate. NIGHT SIGNAL gives the model a different body.
+The Falling Garden is free and complete. Further releases are paid, self-contained time dioramas with new causal grammars:
 
-The human has the ear, judgment, and final key. The agent has the spectrum instruments, machine evidence, and internal relays. Their actions meet in one live state. The WebMCP call is not the demo payoff; the payoff is a voice suddenly emerging from static because two operators coordinated.
+- a glacier where the agent shapes snowfall decades before the human crosses the melt;
+- a theater where the agent stages opening night and the human explores its abandoned final performance;
+- a city block where the agent plants foundations and the human traverses the skyline they produced.
 
-It has a retellable image: **a person holding a tuning wheel steady while an invisible partner snaps the last relay into place.**
+Those are future commercial objects, not dependencies of the launch. The first game ends cleanly after seven minutes and contains no locked menu, empty chapter grid, or “coming soon” door.
 
-It also reads instantly with every OpenAI mark removed. “A co-op game for nights when nobody else is online” is a product. “A showcase of browser tools” is not.
+With every OpenAI mark removed, the Product Hunt line is:
 
-## The 30-second submission cut
+> **A co-op game with a partner one century behind you.**
 
-- **0–04 seconds:** Cold open on static and the sentence: “This radio needs two operators. You are one.”
-- **04–10 seconds:** The human tunes by ear and catches three bells beneath a voice.
-- **10–16 seconds:** The agent scans; the console needle jumps and paper telemetry prints.
-- **16–24 seconds:** The human holds the carrier while the agent calls `bridge_circuit`; the relay slams across and the voice becomes clear.
-- **24–28 seconds:** Evidence lights the response key. The human presses **TRANSMIT**.
-- **28–30 seconds:** Thermal card: **SIGNAL RECEIVED — BOTH OPERATORS PRESENT.**
+The hero GIF is the tree catching the player. Strangers understand the desire before they know who operates the past.
 
-Only after that shot does the video explain WebMCP.
+## Why this beats the field
+
+Two thousand entries will show an agent completing an existing web task.
+
+ELSEWHEN gives the agent an impossible physical role. The agent does not fill, fetch, recommend, approve, or summarize. It occupies another century of the page.
+
+The page does not merely report a tool result. It ages that result through one hundred years of authored consequence and replaces the live world around a moving person.
+
+The judge’s retelling is one sentence:
+
+> “The AI planted a seed in the past on the same page, and a hundred-year-old tree grew into the present and caught the player.”
+
+That is the product, the WebMCP explanation, and the demo payoff at once.
 
 ## The seven-day ship
 
-Ship one small, complete game—not a platform pretending to be a roadmap.
+The seven-day object is **The Falling Garden**, not an engine, editor, platform, season, or pitch deck.
 
-### The complete launch object
+### Scope lock
 
-- One polished eight-minute episode: **Signal 001: Three Bells**.
-- One console, one room, six agent tools, three puzzle phases, and multiple authored failure endings.
-- An embedded calibration that teaches the human controls and proves the agent can reach every tool before the timer starts.
-- Seven deterministic Daily Drift boards built from a tested puzzle grammar, providing a return loop without generated narrative.
-- Local progress, instant reset, a shareable result card, and no account or billing work.
-- A clear unsupported-browser gate and a short solo calibration—not a fake degraded version of the game.
-- A public hosted build, a clean public repository, and a sub-three-minute video that opens on the coupled action.
+- One side-on glasshouse with four connected zones.
+- One human move set: run, jump, climb, place beacon.
+- One deterministic causal graph with four mutable anchors.
+- Three echoes per checkpoint.
+- Six registered tools.
+- Three major century transformations: tree, water, and clockwork-light.
+- One opening, one escalating middle, one causal-braid finale, one success ending, and authored failure states.
+- One short calibration scene that proves the agent can see and operate every tool before play begins.
+- One-click reset to the latest authored checkpoint.
+- One shareable final braid.
+- Keyboard and touch controls, captions, high contrast, and reduced-motion state swaps.
+- No login, profile, billing, level selector, editor, procedural generation, or multiplayer infrastructure.
 
 ### Build order
 
-1. Freeze the episode clue graph, power economy, relay truth table, and all endings.
-2. Build the deterministic session engine and test every valid and invalid transition without a model.
-3. Build the one instrument and authored audio against that engine.
-4. Register the six tools with narrow schemas, revisions, idempotency, and in-world failures.
-5. Add the coupling window, calibration, reset, unsupported-browser state, and result card.
-6. Run full sessions with a naive human and the actual browser agent; cut any clue that requires author explanation.
-7. Spend the remaining polish budget on sound, physical response, readable state, deployment reliability, repository instructions, and the video.
+1. Freeze the four-zone map, causal graph, valid tool inputs, echo economy, failure states, and ending.
+2. Implement the session reducer and exhaustively test every state transition without a model or animation.
+3. Implement human movement and the present collision maps.
+4. Draw both authored states of each zone and the three hero transformation sequences.
+5. Bind the six tools to the reducer, live page revisions, and visible state changes.
+6. Add calibration, checkpoints, unsupported-browser handling, accessibility modes, and the final braid.
+7. Run complete sessions with the actual browser agent and first-time humans; remove every moment that needs maker narration.
+8. Host it, publish the clean repository, and cut a sub-three-minute video that opens on the falling-tree shot.
 
-### Definition of finished
+### Definition of complete
 
-A first-time player can open the site, calibrate both operators, complete or fail the whole episode, understand why, replay it, and share the result without the maker speaking. Every visible control works. Every tool has an in-world consequence. Every ending is authored. There are no “coming soon” controls.
+A first-time player can open the page, connect the second temporal operator, learn both roles, reach an ending, understand every success or failure, reset, and replay without the maker speaking.
+
+Every control works. Every tool changes visible matter. Every consequence is authored. Every route terminates. There is no placeholder content and no promised platform.
 
 ## Risks and hard answers
 
-### Model latency could ruin simultaneous play
+### The causal system could explode in scope
 
-The capacitor window begins when `bridge_circuit` returns, not when the model starts thinking. It stays open long enough for a human reaction but visibly drains. The tension is real; network delay is not punished.
+Do not build a general time simulator. Build a finite reducer with four anchors and authored cross-products. Each valid combination maps to known vector geometry, collision data, and animation. The illusion is vast; the state space is deliberately small.
 
-### Model variance could soft-lock the episode
+### Model latency could break the fall
 
-Tool values are enumerable, actions are reversible until transmission, duplicate calls are idempotent, and calibration exercises every capability. The game engine—not model prose—unlocks phases. A phase reset restores a known revision without restarting the story.
+Entering a past operation puts the present into a visible **time shear**: the human keeps lateral control while vertical motion eases to one-quarter speed. The fall resumes at full speed when the page receives a tool result. Thinking delay becomes cinematic tension, not a network penalty.
 
-### The agent may see information intended for the human
+### The model could make a bad choice
 
-Human clues live in authored audio, not page text, tool descriptions, or tool results. Solution state stays server-side. Machine tools expose only the fragments needed for the agent’s role.
+Bad choices create authored, playable consequences. They do not corrupt the session. Each checkpoint restores the echo budget and causal state. Tool schemas enumerate valid targets, so the model can be wrong but cannot be nonsensical.
 
-### It could still look like a tool-call demo
+### The demo could look pre-scripted
 
-Never lead with ChatGPT, schemas, a tool log, or narration. Lead with the radio changing under two operators. If the console is not compelling with the host chrome cropped out, the build is not done.
+The human places the beacon and enters the fall from a visibly chosen position. The agent selects a bed from live `reveal_past` results. The tree emerges from that bed and its branch alignment uses the current water and mirror state. A second run from another position produces a different catch or a miss.
 
-### One episode could feel like a prototype
+### The WebMCP role could still require explanation
 
-The episode has a beginning, escalation, ending, failure paths, replay, and a daily mode. It is sold as a short game, not as an empty “platform for future stories.” A season is expansion, not completion debt.
+The interface labels the temporal seam **OTHER OPERATOR — 100 YEARS EARLIER**. The human controls remain on the present side. Every agent mutation visibly begins behind the seam and propagates into the human’s side. The ten-second caption states the whole mechanism: **YOU PLAY NOW. YOUR AGENT PLAYS THEN.**
 
-### Audio creates an accessibility wall
+### It could become another AI game gimmick
 
-Calibration offers audio, timed-light, and vibration-pattern modes. The clue graph tests distinctions, not hearing ability. All physical state also has text labels and reduced-motion behavior.
+The authored level must work as a short film with interaction: a clear opening image, escalating transformations, a final braid, and an ending worth reaching. AI availability solves the second-player problem; it is not the content.
 
-### Handcrafted content is expensive
+### One chapter could look unfinished
 
-Good. Scarcity is part of the product. Seasons are short, authored, and paid. Deterministic Daily Drift provides repetition without asking a model to manufacture meaning.
+There is no chapter menu. The site presents one titled game, starts it, ends it, and offers replay. A seven-minute short can be complete in the same way a short film is complete.
 
-### WebMCP support is early
+### The visual could miss “cinematic”
 
-The challenge build treats capability detection as a front door, not an error. The product’s state engine and tool contract are protocol-independent, so a native partner or remote-human adapter can replace WebMCP without replacing the game.
+Spend the visual budget on one diorama and three transformations, not breadth. The tree shot is the quality gate. Until the century-growth wipe, root fracture, branch catch, camera response, and collision all read as one continuous event, nothing peripheral gets built.
+
+### A normal embedded model could also operate the past
+
+Correct—and that is why the product survives the protocol. In the challenge build, WebMCP is still load-bearing because it gives the user’s existing agent the role without an in-product chatbot or model integration. The protocol is replaceable. The desire is not.
 
 ## God-tier bar
 
 **Pass.**
 
-On Product Hunt with no OpenAI logo, the launch line is:
+No OpenAI logo. No MCP acronym. No agent dashboard. No technical narration.
 
-> **A one-player co-op radio mystery. You hear the signal. Your invisible partner controls the machine.**
+A ruined glasshouse. A falling figure. A seed planted one century earlier. A tree aging into existence fast enough to catch them.
 
-The hero media is a hand holding the frequency while a relay moves by itself. The first signal is playable immediately. People come for the object, tension, sound, and story; AI merely explains why the second operator is always available.
+People click because they want to feel that happen under their hands.
 
-Build NIGHT SIGNAL. Nothing else in this brief gets the week.
+Build ELSEWHEN. Nothing else gets the week.
