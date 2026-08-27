@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 820" width="420" height="820" role="img" aria-label="Seeded dinner receipt from North and Vine">
+  <defs>
+    <filter id="paper" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" result="n"/>
+      <feColorMatrix type="saturate" values="0" in="n" result="g"/>
+      <feComponentTransfer in="g" result="s">
+        <feFuncA type="linear" slope="0.18"/>
+      </feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="s" mode="multiply"/>
+    </filter>
+    <pattern id="dots" width="6" height="4" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="2" r="0.6" fill="#2a221c" opacity="0.35"/>
+    </pattern>
+  </defs>
+  <rect width="420" height="820" fill="#f4ead6"/>
+  <rect width="420" height="820" fill="#f4ead6" filter="url(#paper)"/>
+  <rect x="0" y="0" width="8" height="820" fill="#ead9b8"/>
+  <rect x="412" y="0" width="8" height="820" fill="#ead9b8"/>
+
+  <g font-family="ui-monospace, 'IBM Plex Mono', monospace" fill="#2a221c" text-anchor="middle">
+    <text x="210" y="56" font-size="28" font-weight="700" letter-spacing="3">NORTH &amp; VINE</text>
+    <text x="210" y="80" font-size="12" letter-spacing="2">neighborhood kitchen</text>
+    <text x="210" y="108" font-size="11">400 pine terrace · table 14</text>
+    <text x="210" y="126" font-size="11">pat · 22 aug 2026 · 9:14p</text>
+    <text x="210" y="148" font-size="11">guest check 1842</text>
+  </g>
+
+  <rect x="36" y="166" width="348" height="4" fill="url(#dots)"/>
+
+  <g font-family="ui-monospace, 'IBM Plex Mono', monospace" fill="#2a221c" font-size="14">
+    <text x="48" y="212">olives &amp; almonds</text><text x="372" y="212" text-anchor="end">9.00</text>
+    <text x="48" y="240">grilled bread</text><text x="372" y="240" text-anchor="end">7.00</text>
+    <text x="48" y="268">little gem salad</text><text x="372" y="268" text-anchor="end">15.00</text>
+    <text x="48" y="296">roast half chicken</text><text x="372" y="296" text-anchor="end">27.00</text>
+    <text x="48" y="324">cacio e pepe</text><text x="372" y="324" text-anchor="end">23.00</text>
+    <text x="48" y="352">steelhead trout</text><text x="372" y="352" text-anchor="end">31.00</text>
+    <text x="48" y="380">mushroom risotto</text><text x="372" y="380" text-anchor="end">25.00</text>
+    <text x="48" y="408">old fashioned</text><text x="372" y="408" text-anchor="end">14.00</text>
+    <text x="48" y="436">negroni</text><text x="372" y="436" text-anchor="end">14.00</text>
+    <text x="48" y="464">pinot noir glass</text><text x="372" y="464" text-anchor="end">13.00</text>
+    <text x="48" y="492">sparkling water</text><text x="372" y="492" text-anchor="end">5.00</text>
+    <text x="48" y="520">tiramisu</text><text x="372" y="520" text-anchor="end">12.00</text>
+  </g>
+
+  <rect x="36" y="540" width="348" height="4" fill="url(#dots)"/>
+
+  <g font-family="ui-monospace, 'IBM Plex Mono', monospace" fill="#2a221c" font-size="14">
+    <text x="48" y="564">subtotal</text><text x="372" y="564" text-anchor="end">195.00</text>
+    <text x="48" y="592">tax 8%</text><text x="372" y="592" text-anchor="end">15.60</text>
+    <text x="48" y="620">kitchen</text><text x="372" y="620" text-anchor="end">5.85</text>
+    <text x="48" y="648">tip 20%</text><text x="372" y="648" text-anchor="end">39.00</text>
+  </g>
+
+  <rect x="36" y="662" width="348" height="3" fill="#2a221c" opacity="0.7"/>
+  <g font-family="ui-monospace, 'IBM Plex Mono', monospace" fill="#2a221c" font-size="18" font-weight="700">
+    <text x="48" y="692">total</text><text x="372" y="692" text-anchor="end">255.45</text>
+  </g>
+
+  <g font-family="ui-monospace, 'IBM Plex Mono', monospace" fill="#2a221c" text-anchor="middle">
+    <text x="210" y="732" font-size="12">card · closed by the table</text>
+    <text x="210" y="756" font-size="12">thank you  sit longer</text>
+    <text x="210" y="788" font-size="10" opacity="0.7">fictional check · demo only</text>
+  </g>
+</svg>
