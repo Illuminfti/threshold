@@ -115,6 +115,7 @@ h1 {
   position: relative;
   background: #111;
   overflow: hidden;
+  aspect-ratio: 420 / 820;
 }
 
 .photo-stack.is-drop {
@@ -123,15 +124,19 @@ h1 {
 }
 
 .receipt-photo {
+  position: absolute;
+  inset: 0;
   display: block;
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: fill;
   filter: contrast(1.04) saturate(0.92);
 }
 
 .overlays {
   position: absolute;
   inset: 0;
+  z-index: 1;
 }
 
 .hit {
@@ -193,6 +198,8 @@ h1 {
   padding: 10px 12px;
   background: linear-gradient(180deg, transparent, rgba(20, 12, 8, 0.78));
   color: var(--paper);
+  pointer-events: none;
+  z-index: 2;
 }
 
 .balance-strip .pill {

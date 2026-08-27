@@ -19,11 +19,15 @@ import { onWebmcpStatus, webmcpStatus } from "./webmcp.js";
 
 let root;
 let pencil = null;
+let booted = false;
+let lastPhotoSrc = "";
 
 export function mount(el) {
   root = el;
+  paintShell();
+  bind();
   subscribe(render);
-  onWebmcpStatus(render);
+  onWebmcpStatus(paintWebmcp);
   render();
 }
 
@@ -67,12 +71,7 @@ function initials(name) {
     .toUpperCase();
 }
 
-function render() {
-  if (!root) return;
-  const snap = snapshot();
-  const check = snap.check;
-  const selected = snap.lines.find((l) => l.id === snap.selectedLineId) || null;
-
+function paintShell() {
   root.innerHTML = `
     <div class="grain" aria-hidden="true"></div>
     <header class="mast">
@@ -86,15 +85,15 @@ function render() {
 
     <main class="table">
       <section class="stage" aria-label="Receipt on the table">
-        <div class="photo-frame ${snap.seeded ? "is-seeded" : "is-live"}" id="photo-frame">
+        <div class="photo-frame is-seeded" id="photo-frame">
           <div class="photo-stack" id="drop-target">
-            <img class="receipt-photo" id="receipt-photo" alt="${snap.merchant} guest check" src="${snap.photoSrc}" />
+            <img class="receipt-photo" id="receipt-photo" alt="guest check" src="./assets/receipt.svg" />
             <div class="overlays" id="overlays"></div>
             <div class="balance-strip" id="balance-strip"></div>
           </div>
           <div class="photo-caption">
-            <span>${snap.merchant}${snap.table ? ` · table ${snap.table}` : ""}</span>
-            <span>${snap.photoStayed ? "never left this page" : ""}</span>
+            <span id="caption-left"></span>
+            <span id="caption-right">never left this page</span>
           </div>
         </div>
         <div class="dropbar">
@@ -111,7 +110,7 @@ function render() {
         <section class="card seats">
           <div class="card-head">
             <h2>The table</h2>
-            <p>${snap.note}</p>
+            <p id="table-note"></p>
           </div>
           <div class="chips" id="chips"></div>
           <form class="seat-form" id="seat-form">
@@ -123,11 +122,7 @@ function render() {
         <section class="card tabs">
           <div class="card-head">
             <h2>On this check</h2>
-            <p class="${check.sumsToBill ? "ok" : "warn"}">${
-              check.sumsToBill
-                ? `Foots to ${formatCents(check.bill, snap.currency)}`
-                : "Does not foot — keep assigning"
-            }</p>
+            <p id="foot-note"></p>
           </div>
           <ul class="totals" id="totals"></ul>
         </section>
@@ -137,27 +132,60 @@ function render() {
             <h2>The ask</h2>
             <p>Drafted here. Sent by a person. Never by Split.</p>
           </div>
-          <pre class="ask" id="ask">${escapeHtml(snap.draftAsk || "No ask on the table yet.")}</pre>
+          <pre class="ask" id="ask"></pre>
           <div class="ask-actions">
-            <button type="button" class="copy" id="copy-ask" ${snap.draftAsk ? "" : "disabled"}>Copy the ask</button>
+            <button type="button" class="copy" id="copy-ask" disabled>Copy the ask</button>
             <button type="button" class="send" disabled title="There is no send tool. A human sends this elsewhere.">Send · disabled</button>
           </div>
         </section>
 
         <div class="utility">
           <button type="button" class="ghost" id="reset">Reset assignments</button>
-          ${selected && selected.kind === "item" && !snap.seeded ? `<button type="button" class="ghost" id="remove-line">Remove ${escapeHtml(selected.name)}</button>` : ""}
+          <button type="button" class="ghost" id="remove-line" hidden>Remove line</button>
         </div>
-        ${snap.flash ? `<p class="flash">${escapeHtml(snap.flash)}</p>` : ""}
+        <p class="flash" id="flash" hidden></p>
       </aside>
     </main>
   `;
+  booted = true;
+}
 
+function render() {
+  if (!booted) return;
+  const snap = snapshot();
+  const photo = document.getElementById("receipt-photo");
+  if (snap.photoSrc !== lastPhotoSrc) {
+    lastPhotoSrc = snap.photoSrc;
+    photo.src = snap.photoSrc;
+  }
+  photo.alt = `${snap.merchant} guest check`;
+  document.getElementById("photo-frame").classList.toggle("is-seeded", snap.seeded);
+  document.getElementById("photo-frame").classList.toggle("is-live", !snap.seeded);
+  document.getElementById("caption-left").textContent = `${snap.merchant}${snap.table ? ` · table ${snap.table}` : ""}`;
+  document.getElementById("caption-right").textContent = snap.photoStayed ? "never left this page" : "";
+  document.getElementById("table-note").textContent = snap.note;
+  const foot = document.getElementById("foot-note");
+  foot.textContent = snap.check.sumsToBill
+    ? `Foots to ${formatCents(snap.check.bill, snap.currency)}`
+    : "Does not foot — keep assigning";
+  foot.className = snap.check.sumsToBill ? "ok" : "warn";
+  document.getElementById("ask").textContent = snap.draftAsk || "No ask on the table yet.";
+  document.getElementById("copy-ask").disabled = !snap.draftAsk;
+  const flash = document.getElementById("flash");
+  flash.hidden = !snap.flash;
+  flash.textContent = snap.flash || "";
+  const selected = snap.lines.find((l) => l.id === snap.selectedLineId) || null;
+  const remove = document.getElementById("remove-line");
+  if (selected && selected.kind === "item" && !snap.seeded) {
+    remove.hidden = false;
+    remove.textContent = `Remove ${selected.name}`;
+  } else {
+    remove.hidden = true;
+  }
   paintOverlays(snap);
   paintChips(snap);
-  paintTotals(snap, check);
+  paintTotals(snap);
   paintWebmcp();
-  bind(snap);
 }
 
 function paintOverlays(snap) {
@@ -200,7 +228,9 @@ function paintChips(snap) {
   }
   chips.innerHTML = snap.people
     .map((p) => {
-      const on = snap.selectedLineId && (snap.lines.find((l) => l.id === snap.selectedLineId)?.assignees || []).some((a) => a.personId === p.id);
+      const on =
+        snap.selectedLineId &&
+        (snap.lines.find((l) => l.id === snap.selectedLineId)?.assignees || []).some((a) => a.personId === p.id);
       return `<button type="button" class="chip ${snap.payerId === p.id ? "is-payer" : ""} ${on ? "is-on" : ""}" data-person="${p.id}" style="--c:${p.color}">
         <i></i>
         <span>${escapeHtml(p.name)}</span>
@@ -210,13 +240,13 @@ function paintChips(snap) {
     .join("");
 }
 
-function paintTotals(snap, check) {
+function paintTotals(snap) {
   const totals = document.getElementById("totals");
   if (!snap.people.length) {
     totals.innerHTML = `<li class="empty">Totals land on the photo as soon as people have lines.</li>`;
     return;
   }
-  totals.innerHTML = check.people
+  totals.innerHTML = snap.check.people
     .map((p) => {
       const person = personById(p.id);
       return `<li>
@@ -233,6 +263,7 @@ function paintTotals(snap, check) {
 
 function paintWebmcp() {
   const el = document.getElementById("webmcp-pill");
+  if (!el) return;
   const status = webmcpStatus();
   if (status.available && status.registered) {
     el.innerHTML = `<span class="pill live">${status.registered} site tools · ${status.via}</span>`;
@@ -243,7 +274,7 @@ function paintWebmcp() {
   }
 }
 
-function bind(snap) {
+function bind() {
   document.getElementById("file").addEventListener("change", (e) => {
     const file = e.target.files?.[0];
     if (file) takeFile(file);
@@ -254,8 +285,10 @@ function bind(snap) {
     await playDemoScript({ delay: 90 });
   });
   document.getElementById("reset").addEventListener("click", () => resetAssignments());
-  const remove = document.getElementById("remove-line");
-  if (remove) remove.addEventListener("click", () => removeLine(snap.selectedLineId));
+  document.getElementById("remove-line").addEventListener("click", () => {
+    const id = getState().selectedLineId;
+    if (id) removeLine(id);
+  });
 
   document.getElementById("seat-form").addEventListener("submit", (e) => {
     e.preventDefault();
@@ -270,11 +303,11 @@ function bind(snap) {
     const id = chip.dataset.person;
     const person = personById(id);
     if (!person) return;
-    if (e.target.closest("em") || !snap.selectedLineId) {
+    if (e.target.closest("em") || !getState().selectedLineId) {
       setPayer(person.name);
       return;
     }
-    toggleAssignee(snap.selectedLineId, id);
+    toggleAssignee(getState().selectedLineId, id);
   });
 
   document.getElementById("overlays").addEventListener("click", (e) => {
@@ -285,18 +318,19 @@ function bind(snap) {
   });
 
   document.getElementById("receipt-photo").addEventListener("click", (e) => {
-    if (snap.seeded) return;
+    if (getState().seeded) return;
     const rect = e.currentTarget.getBoundingClientRect();
     const y = ((e.clientY - rect.top) / rect.height) * RECEIPT_VIEW.height;
     openPencil(y);
   });
 
   document.getElementById("copy-ask").addEventListener("click", async () => {
-    if (!snap.draftAsk) return;
+    const text = getState().draftAsk;
+    if (!text) return;
     try {
-      await navigator.clipboard.writeText(snap.draftAsk);
+      await navigator.clipboard.writeText(text);
     } catch {
-      window.prompt("Copy the ask", snap.draftAsk);
+      window.prompt("Copy the ask", text);
     }
   });
 

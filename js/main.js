@@ -12,6 +12,7 @@ window.Split = {
   tools: toolFns,
   playDemoScript,
   status: webmcpStatus,
+  syncTools,
 };
 
 document.documentElement.classList.add("is-booted");
